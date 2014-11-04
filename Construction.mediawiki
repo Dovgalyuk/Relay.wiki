@@ -40,7 +40,7 @@ Relays required for ALU components:
 
 ALU board:
 
-![](https://github.com/Dovgaluk/Relay/blob/master/Schemes/ALU%20board.png)
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/ALU%20board.png]]
 
 Photo of completed ALU:
 
