@@ -1,0 +1,74 @@
+This computer is based on 24v 4PDT relays (Four-Pole-Double-Throw). Each of the relays has a LED indicating whether it on or off.
+
+Power supply has 6.5A/24V output. 24V was selected instead of widely available 12V to reduce the current and make wires thinner.
+But this decision has an opposite side: there are no LEDs with integrated resistors for 24V.
+
+== ALU ==
+
+Relays required for ALU components:
+{| class="wikitable"
+!Component
+!Number of relays
+|-
+|Adder
+|16
+|-
+|Subtractor
+|16
+|-
+|Logic
+|16
+|-
+|Shifter
+|0
+|-
+|Result register
+|13
+|-
+|Decoder
+|5
+|-
+|Enable circuits
+|19
+|-
+|CY storage
+|3
+|-
+!Total
+!88
+|}
+
+ALU board:
+
+![](https://github.com/Dovgaluk/Relay/blob/master/Schemes/ALU%20board.png)
+
+Photo of completed ALU:
+
+[[File:ALU_complete.JPG]]
+
+== Registers module ==
+
+Relays required for registers:
+{| class="wikitable"
+!Component
+!Number of relays
+|-
+|Data
+|64
+|-
+|Load
+|8
+|-
+|Data enable
+|16
+|-
+|Address enable
+|8
+|-
+!Total
+!96
+|}
+
+Registers board:
+
+[[File:Registers_board_thumb.jpg|1024px|link=File:Registers_board.png]]
