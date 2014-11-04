@@ -44,7 +44,7 @@ ALU board:
 
 Photo of completed ALU:
 
-[[File:ALU_complete.JPG]]
+[[https://github.com/Dovgaluk/Relay/blob/master/Photos/ALU%20complete.JPG]]
 
 == Registers module ==
 
