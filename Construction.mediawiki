@@ -71,4 +71,4 @@ Relays required for registers:
 
 Registers board:
 
-[[File:Registers_board_thumb.jpg|1024px|link=File:Registers_board.png]]
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/Registers%20board.png]]
