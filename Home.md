@@ -29,3 +29,5 @@ i² 8-Bit Relay Computer: http://isquared.weebly.com/
 Kilian Leonhardt's relay computer: http://www.relaiscomputer.de/
 
 Der Relaisrechner: http://www.schlaefendorf.de/relaisrechner/dokumentation/index.html
+
+Zusie: http://www.nablaman.com/relay
