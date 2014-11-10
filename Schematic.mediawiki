@@ -12,3 +12,9 @@ Schematic for representing the relays was taken from Harry Porter's page:
 
 == Blocks interconnections ==
 
+Computer contains several blocks:
+* ALU
+* Registers file
+* ? PC control
+* ? Instruction decoder
+* ? Memory
