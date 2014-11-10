@@ -17,7 +17,7 @@ Calculations performed with ALU contain the following steps:
 
 These actions are performed by the following signals:
 
-[[File:ALU_timing.jpg]]
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/ALU%20timing.jpg]]
 
 ALU requires 5 clock ticks to calculate, latch, and feed the result to the bus:
 # Tick 1 - LD_RES resets result register, and SEL_ALU enables specific ALU block and latches the result into the result register.
@@ -34,14 +34,14 @@ Adder has "dual rail" design which was invented by Konrad Zuse for his Z3 comput
 Adder block takes two arguments, CY, and ~CY as an input and produces 8 bits of sum
 and one bit of Carry.
 
-[[File:Adder.jpg]]
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/Adder.png]]
 
 == Subtractor block ==
 
 Subtractor block takes two arguments, CY, and ~CY as an input and produces 8 bits of difference
 and one bit of Carry.
 
-[[File:Subtractor.jpg]]
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/Subtractor.png]]
 
 == Logic block ==
 
@@ -50,7 +50,7 @@ Logic block consists of several parts:
 # ROR block
 # SHR/RCR block
 
-[[File:Logic.jpg]]
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/Logic.png]]
 
 == CY storage ==
 
@@ -62,7 +62,7 @@ Another one (Load) is used when CY value from the output of ALU should be stored
 
 When Select is not enabled +V is passed to ~CY output to make correct adding/subtracting.
 
-[[File:CY_storage.jpg]]
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/CY%20storage.png]]
 
 == ALU result register ==
 
@@ -74,7 +74,7 @@ Result of calculation is loaded by LD_RES signal and selected to data bus by usi
 
 One switch of every storage relay is used for generating Z flag which is used for conditional jumps.
 
-[[File:ALU_result.jpg]]
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/ALU%20result.png]]
 
 == ALU operations decoder ==
 
@@ -83,7 +83,7 @@ different ALU modules (adder, subtractor, OR, XOR, AND, shifter).
 
 It also generates signal for selecting CY for ALU input. It is used by ADC, SBC, and RCR operations.
 
-[[File:ALU_decoder.jpg]]
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/ALU%20decoder.png]]
 
 == Enable circuits ==
 
@@ -91,10 +91,10 @@ Enable circuits are used to pass ALU blocks outputs to result register.
 
 Output bits include 8 bits of result and CY value for Adder, Subtractor, and Shifter blocks.
 
-[[File:ALU_enable.jpg]]
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/ALU%20enable.png]]
 
 == Shifter circuits ==
 
 Shifters do not have any relays. They contain just wires for thansferring input bits to the output of the block.
 
-[[File:Shifter.jpg]]
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/Shifter.png]]
