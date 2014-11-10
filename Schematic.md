@@ -9,3 +9,6 @@ Schematic for representing the relays was taken from Harry Porter's page:
 [[CD, M, LR registers]]
 
 [[ALU]]
+
+== Blocks interconnections ==
+
