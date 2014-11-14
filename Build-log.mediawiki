@@ -1,3 +1,7 @@
+== 2014-07-29 Attached all components on the board for registers module ==
+The next step is wiring these components altogether.
+[[https://github.com/Dovgaluk/Relay/blob/master/Photos/Registers%202.jpg]]
+
 == 2014-06-29 Cabinet for registers ==
 Created cabinet for registers module:
 [[https://github.com/Dovgaluk/Relay/blob/master/Photos/Registers%20cabinet.jpg]]
