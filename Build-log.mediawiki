@@ -1,3 +1,56 @@
+== 2014-06-29 Cabinet for registers ==
+Created cabinet for registers module:
+[[https://github.com/Dovgaluk/Relay/blob/master/Photos/Registers%20cabinet.jpg]]
+
+I also bought cable for connecting modules, switches for ROM block, and 0.47 Ohm resistors to insert them into +V line. This is needed to allow connecting two different power supplies to the same power line.
+[[https://github.com/Dovgaluk/Relay/blob/master/Photos/Components%202.jpg]]
+== 2014-05-28 Started building of the registers module ==
+Last two or three weeks I spent on designing registers module. I decided to make all the registers 8 bit width. I decided to extend 4-bit upper halves of the address registers to increase number of full 8-bit registers that could be used as ALU inputs/outputs.
+
+All registers will be able to be connected to the both data buses. M and LR registers will also include relays for connecting them to the address bus.
+
+Now I almost made the board, cut the cabinet, and got the relays for the registers module.
+
+== 2014-04-26 Published ALU review on habrahabr.ru ==
+I published review of ALU creation process on habrahabr.ru http://habrahabr.ru/post/220865/ (in Russian)
+
+I also added calculation of ALU creation cost into this publication. It was at level of 21670 RUR (about $600 at today's exchange rate).
+
+== 2014-04-20 Completely assembled ALU ==
+After last post in the blog I made the following modifications of ALU:
+# All the brass plates were engraved, drilled, and cut.
+# Plates were installed on the main board.
+# Bought and installed plastic backside to the cabinet.
+# Screwed two hinges for hanging cabinet on the wall.
+
+And here it is! Completely assembled ALU:
+[[https://github.com/Dovgaluk/Relay/blob/master/Photos/ALU%20complete.JPG]]
+
+== 2014-01-19 Some engraved plates ==
+I've got some of the plates with text engraved.
+Next I will drill the holes and cut the plate apart.
+[[https://github.com/Dovgaluk/Relay/blob/master/Photos/Plates%20uncut.JPG]]
+
+== 2013-12-15 Assembled ALU module ==
+I tested all ALU functions. Now it looks that everything is almost ok (except the heisenbug with subtract block). Assembled ALU is presented on the following photo:
+[[https://github.com/Dovgaluk/Relay/blob/master/Photos/ALU-2013-12-15.jpg]]
+
+On this photo every relay is switched on and all LEDs (except one - which shows that result is zero) are turned on. 
+
+In this mode ALU consumes 4A of power.
+
+Temperature inside the cabinet is about 40 degrees.
+
+== 2013-12-15 A fistful of bugs ==
+Today I finished wiring of the ALU module (excluding wires to output socket).
+And I made several attempts to fix or replace faulty relays:
+* First, I made parallel connections for two switches in result register
+* Second, I replaced (twice!) the relay in the result enable circuit.
+* Then I changed connection of one of the input pins of the result enable - now it is connected to the "holding" pin of the result (not to the duplicated +V as on the scheme).
+* Next bug was in AND module - poor contact in one of the relays prevented evaluating 0 bit of the result of the 'and' operation.
+
+And the last of the found bugs was not fixed - I found that SUB module sometimes does not pass CY from 0 bit to the output of 1 bit (e.g. when 0 SUB 1 is calculated). But this bug does not manifest itself in every test. It seems that contact is not too bad - sometimes the current can flow through it.
+
 == 2013-12-14 One more buggy relay ==
 I almost finished wiring of the ALU module. After wiring arithmetic blocks' outputs to the result register I noticed, that some of the result bits do not receive values from the adder.
 
@@ -39,6 +92,7 @@ The nuts are not made from brass, but they will be located at the hidden side of
 After finding 3 failed relays within the subtractor module I decided to make a testing board for relays.
 
 I checked about 30 relays using this board and all of them seem good. It seems strange because I found ~5 bad relays within set of ~50 already assembled.
+[[https://github.com/Dovgaluk/Relay/blob/master/Photos/TestingBoard.JPG]]
 
 == 2013-05-05 Assembled cabinet ==
 I finally assembled the cabinet and inserted the ALU board into it.
@@ -116,6 +170,8 @@ First components for the computer:
 * 6 relays TRY-24VDC-S-4CL with green LEDs
 * 1 power supply with 24V/6.5A output
 * 10 meters of 0.12mm2 cable
+
+[[https://github.com/Dovgaluk/Relay/blob/master/Photos/First%20components.JPG]]
 
 == 2012-11-27 The beginning ==
 This projects was created to describe building of retro-style relay computer.
