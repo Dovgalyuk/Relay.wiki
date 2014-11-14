@@ -1,3 +1,53 @@
+== 2013-11-04 Soldered subtractor module ==
+Today I finished soldering of the subtractor module.
+
+Subtractor is one of the unique modules that is not presented in other modern relay computers (like Harry Porter's computer).
+
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/Subtractor.png]]
+
+== 2013-08-23 Plates, nuts, and bolts ==
+Bought four 200x200x0.3mm brass plates for making relay nameplates and M3 nuts&bolts for fastening plates on the main board.
+
+The nuts are not made from brass, but they will be located at the hidden side of the plates and will not be visible.
+
+== 2013-06-09 Relay testing board ==
+After finding 3 failed relays within the subtractor module I decided to make a testing board for relays.
+
+I checked about 30 relays using this board and all of them seem good. It seems strange because I found ~5 bad relays within set of ~50 already assembled.
+
+== 2013-05-05 Assembled cabinet ==
+I finally assembled the cabinet and inserted the ALU board into it.
+
+The cabinet is made of merbau timber and finished with oil and wax.
+
+The dimensions of the cabinet are the following: height - 74cm, width - 56cm, depth - 14cm.
+
+[[https://github.com/Dovgaluk/Relay/blob/master/Photos/cabinet.JPG]]
+
+== 2013-04-04 Components for testing ==
+Bought another 24V power supply and one socket for relay.
+
+I will use them in relay testing module. And power supply block will later be reused in one of the computer modules.
+
+== 2013-03-25 More relays ==
+Bought 100 relays SCLD-W-B-L-4PDT-C 24VDC with red LEDs.
+
+Because of many failures of relays I plan to make testing circuit to test them before attaching and soldering.
+
+== 2013-03-21 Timber for cabinets ==
+Bought 4 planks (1.5m each) of merbau to make cabinets for ALU and registers modules.
+
+== 2013-03-17 Adder block is finished ==
+Finished soldering and testing of ALU adder block. While replacing bad relay found another one with corrupted contacts. I probably need to make quality inspection before attaching relays to the board and soldering them.
+
+== 2013-03-17 First hardware bugs ==
+I almost finished soldering of ALU adder module (and started using next 10m of wire) and found some strange bugs while testing it.
+
+Some of them were caused by bad soldering (i.e. myself).
+
+And others were really strange.
+First one was caused by twisted wires inside the relay. I fixed it by switching inputs of corresponding pins.
+
 == 2013-03-09 1 bit sum ==
 Soldered 1-bit adder module. Now I can get the result of adding two 1-bit numbers and CY selected by the input switches.
 
