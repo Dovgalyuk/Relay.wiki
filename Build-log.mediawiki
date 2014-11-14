@@ -1,3 +1,47 @@
+== 2013-03-09 1 bit sum ==
+Soldered 1-bit adder module. Now I can get the result of adding two 1-bit numbers and CY selected by the input switches.
+
+After soldering found a bug in CY storage implementation - it did not pass +V to ~CY when the CY output is not selected.
+
+== 2013-03-08 ALU wiring ==
+Made some connections between ALU components. Also connected most of the relays to the ground and +24V lines. I used about 20m of wire to make these connections.
+
+I also make complete wiring for ALU operation code decoder and CY storage. Now these components are almost completely tested.
+
+== 2013-03-01 Backfeed bugs ==
+Found possible backfeeds in ALU schemes. When input register is connected to the result register through the shifter block (because it consists of set of wires) or while passing result to the data bus they can latch values of each other.
+
+This bug may be fixed by creating a "copy" of the result value and input value for shifter by using spare switches of the relays.
+
+== 2013-02-25 Another supply of components ==
+Read the building log of RC-3 relay computer and understood, that I forgot about relay protection.
+
+That is why I had to buy 100 1N4448 diodes and ammeter. I also bought 100 4.3k resistors for panel LEDs that do not have internal ones.
+
+== 2013-02-24 ALU construction started ==
+Several days ago I started building of ALU board.
+
+Now I glued all requiered relays to acrylic panel and drilled the holes for switches and LEDs.
+
+== 2013-02-20 Yet more components ==
+Yet more components were purchased. They will be used to create ALU module:
+* 50 switches
+* 50 meters of wire
+* 100 red LEDs
+
+== 2013-02-17 More components ==
+I've purchased 100 MY4N-J relays. They are packed in 10 boxes - 10 relays per box.
+
+I have also purchased an acrylic plate 1525х2050x6 mm. It will be used for attaching relays and other components on it. First board (for ALU) has size 540x700 mm.
+
+== 2012-12-10 First components ==
+First components for the computer:
+* 25 switches
+* 25 relays SCLD-W-B-L-4PDT-C 24VDC with red LEDs
+* 6 relays TRY-24VDC-S-4CL with green LEDs
+* 1 power supply with 24V/6.5A output
+* 10 meters of 0.12mm2 cable
+
 == 2012-11-27 The beginning ==
 This projects was created to describe building of retro-style relay computer.
 I was inspired by the following implementations of relay computers:
