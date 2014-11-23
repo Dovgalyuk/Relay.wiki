@@ -197,7 +197,7 @@ Format:
 
 Instruction code:
 
-    1aaaa111 aaaaaaaa
+    1111aaaa aaaaaaaa
 
 * a - immediate value of subroutine address
 
@@ -226,7 +226,7 @@ There are the following possible conditions:
 
 Instruction code:
 
-    1aaaaccc aaaaaaaa
+    1cccaaaa aaaaaaaa
 
 * c - code of jump condition
 * a - immediate address
