@@ -62,7 +62,7 @@ Intruction code:
 
     00000000 0-------
 
-## MOV-8 ##
+=== MOV-8 ===
 
 These instructions perform copying of one 8-bit register to another.
 
