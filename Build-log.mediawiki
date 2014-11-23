@@ -1,3 +1,8 @@
+== 2014-11-23 Working on schematic ==
+Going to rework instructions set to create the schematic of the instructions decoder.
+
+I already changed encoding of jmp and call instructions to make them friendly for machine code programmers.
+
 == 2014-11-14 Wiring the registers ==
 For the several last weeks I used to solder the connections within the registers module:
 * Made a cable for ALU and Registers file interconnection. I will use it for testing registers connection to data bus and latching the data from there.
