@@ -1,3 +1,11 @@
+== 2014-11-29 Still working on schematic ==
+Created schematics for registers that I currently soldering.
+All registers can be connected to both data buses. And M/L registers can be connected to address lines.
+
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/Register%20ABCD.png]]
+
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/Register%20ML.png]]
+
 == 2014-11-23 Working on schematic ==
 Going to rework instructions set to create the schematic of the instructions decoder.
 
