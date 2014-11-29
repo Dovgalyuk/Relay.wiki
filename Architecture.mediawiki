@@ -5,16 +5,16 @@ Computer has Harvard architecture. Program is stored in memory with 16-bit data 
 CPU has the following registers:
 
 * A,B,C,D - 8-bit general purpose registers
-* M(M1|M0) - 16-bit register for memory access
-* LR(LR1|LR0) - 16-bit register for subroutines return address and memory access
+* M(M1|M0) - (Memory) 16-bit register for memory access
+* L(L1|L0) - (Link) 16-bit register for subroutines return address and memory access
 * PC - 12-bit program counter
 
-Parts of M and LR registers can be also used as 8 bit registers. They have the following notations:
+Parts of M and L registers can be also used as 8 bit registers. They have the following notations:
 
-* M1 and LR1 for 8 most significant bits. Only 4 LSB bits are used for memory access.
-* M0 and LR0 for 8 least significant bits
+* M1 and L1 for 8 most significant bits. Only 4 LSB bits are used for memory access.
+* M0 and L0 for 8 least significant bits
 
-C and D registers can also be joined into single 16-bit register, which 12 LSB can be transferred to/from other 12-bit registers.
+C and D registers can also be joined into single 16-bit register, which 12/16 LSB can be transferred to/from other 12/16-bit registers.
 
 CPU has 3 flags:
 
@@ -42,16 +42,16 @@ All instructions have the same width of 16 bits.
 Instruction execution consists of the following phases:
 
 * Fetch. During this phase instruction code is loaded from memory, and INC register is loaded with current PC value plus one.
-* Update PC/LR. INC value to PC or LR depending of current instruction.
+* Update PC/L. INC value to PC or L depending of current instruction.
 * Exec. Execute the instrucion and save the result to the destination.
 
 ALU operations also performs loading of source values into it's internal registers during the second phase of execution.
 
 Instructions can have the following parameters:
 
-* G - one of eight 8-bit registers (A, B, C, D, M1, M0, LR1, LR0)
-* W - one of four 12-bit registers (CD, M, LR, PC)
-* P - one of two 12-bit pointers (M, LR)
+* G - one of eight 8-bit registers (A, B, C, D, M1, M0, L1, L0)
+* W - one of four 12-bit registers (CD, M, L, PC)
+* P - one of two 12-bit pointers (M, L)
 * Imm - immediate value (8 or 12 bits depending on instruction)
 
 === HALT ===
@@ -107,7 +107,7 @@ The result of assignment register to itself is undefined.
 
 Simplified mnemonics:
 
-* RET - MOV PC, LR
+* RET - MOV PC, L
 
 === MOV-Imm8 ===
 
@@ -203,7 +203,7 @@ Instruction code:
 
 Semantics:
 
-    LR := PC + 1
+    L := PC + 1
     PC := Imm
 
 === JUMP ===
