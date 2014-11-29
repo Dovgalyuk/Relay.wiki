@@ -85,7 +85,7 @@ The result of assignment register to itself is undefined.
 
 === MOV-12 ===
 
-These instructions perform copying of one 12-bit address register to another.
+These instructions perform copying of one 12/16-bit address register to another.
 
 Format:
 
