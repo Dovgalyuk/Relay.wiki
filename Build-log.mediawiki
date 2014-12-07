@@ -10,7 +10,7 @@ Then I bought two 100 Ohm resistors and two 1500 uF capacitors.
 
 Soldered clock works with ~3 seconds period:
 
-[http://img.youtube.com/vi/7NZI0PF3qEE/0.jpg](http://www.youtube.com/watch?v=7NZI0PF3qEE)
+[[http://img.youtube.com/vi/7NZI0PF3qEE/0.jpg]](http://www.youtube.com/watch?v=7NZI0PF3qEE)
 
 I'll probably reduce the capacitors and make two speeds of execution (switched by "turbo" button).
 
