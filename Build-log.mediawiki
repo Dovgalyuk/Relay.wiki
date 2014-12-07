@@ -8,11 +8,14 @@ Then I bought two 100 Ohm resistors and two 1500 uF capacitors.
 
 [[https://github.com/Dovgaluk/Relay/blob/master/Photos/Components%20RC.jpg]]
 
-Soldered clock works with ~3 seconds period:
+Soldered clock works with 2.66 seconds period:
 
 [[http://img.youtube.com/vi/7NZI0PF3qEE/0.jpg]]
 
 http://www.youtube.com/watch?v=7NZI0PF3qEE
+
+Time for energizing the capacitor and switch on the relay is about 0.2 sec (as I planned).
+And discharging the capacitor and switching off the relay takes 0.93-1.2 sec.
 
 I'll probably reduce the capacitors and make two speeds of execution (switched by "turbo" button).
 
