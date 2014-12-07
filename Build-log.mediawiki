@@ -1,13 +1,16 @@
 == 2014-12-07 Clock generator ==
 Started experimenting on clock generator.
 I designed a scheme which consists of 2 relays and RC circuits:
+
 [[https://github.com/Dovgaluk/Relay/blob/master/Schemes/clock.png]]
 
 Then I bought two 100 Ohm resistors and two 1500 uF capacitors.
+
 [[https://github.com/Dovgaluk/Relay/blob/master/Photos/Components%20RC.jpg]]
 
-Soldered clock works with ... period:
+Soldered clock works with ~3 seconds period:
 
+[[http://www.youtube.com/watch?v=7NZI0PF3qEE]]
 
 I'll probably reduce the capacitors and make two speeds of execution (switched by "turbo" button).
 
