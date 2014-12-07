@@ -22,7 +22,7 @@ CPU has 3 flags:
 * Z - zero
 * S - sign
 
-== Instruction set ==
+== Instructions set ==
 
 The computer has the following instructions' classes:
 
