@@ -54,6 +54,11 @@ Instructions can have the following parameters:
 * P - one of two 12-bit pointers (M, L)
 * Imm - immediate value (8 or 12 bits depending on instruction)
 
+Encoding of P register:
+
+* 0 - M
+* 1 - L
+
 === HALT ===
 
 This class consists of a single instruction, which stops the clock and thus stops the execution of a program.
