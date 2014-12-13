@@ -162,7 +162,7 @@ Format:
 
 Instruction code:
 
-    010a0ddd --------
+    010a0ddd 1-------
 
 * a - code of address register P
 * d - code of destination register G
@@ -183,7 +183,7 @@ Format:
 
 Instruction code:
 
-    010a1sss --------
+    010a1sss 1-------
 
 * a - code of address register P
 * s - code of source register G
@@ -258,16 +258,17 @@ Format:
 * OP - operation to calculate
 * Gd - destination register
 * Gs1 - first operand
-* Gs2 - second operand
+* Gs2 - second operand - register or 3-bit immediate value
 
 Instruction code:
 
-    0001bddd bbxxxyyy
+    001ibddd bbxxxyyy
 
 * b - code of operation
 * d - code of destination register
 * x - code of the first operand
 * y - code of the second operand
+* i - immediate version
 
 ALU supports the following binary operations that are encoded by 'a' field of the instruction code:
 
@@ -282,6 +283,11 @@ ALU supports the following binary operations that are encoded by 'a' field of th
 
 Semantics of the operations:
 
+    Gs2 value for all operations:
+        if (i == 0)
+            Gs2 = Reg[yyy]
+        else
+            Gs2 = yyy
     ADC (code 000):
         Gd = (Gs1 + Gs2 + CY) & 0xff
         CY = (Gs1 + Gs2 + CY) >> 8
@@ -333,7 +339,7 @@ Format:
 
 Instruction code:
 
-    00011ddd 11sssuu0
+    001-1ddd 11sssuu0
 
 * d - destination register code
 * s - source register code
