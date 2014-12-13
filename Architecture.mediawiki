@@ -216,13 +216,15 @@ Format:
 
 There are the following possible conditions:
 
-* A - jump always
-* Z - jump if zero (Z=1)
-* NZ - jump if not zero (Z=0)
-* C - jump if carry (C=1)
-* NC - jump if not carry (C=0)
-* S - jump if negative (S=1)
-* NS - jump if positive (S=0)
+* 000: A - jump always
+* 001: Z - jump if zero (Z=1)
+* 010: NS - jump if positive (S=0)
+* 011: C - jump if carry (C=1)
+* 100: NC - jump if not carry (C=0)
+* 101: S - jump if negative (S=1)
+* 110: NZ - jump if not zero (Z=0)
+
+NC, NZ, and NS codes are inverted versions of C, Z, and S respectively.
 
 Instruction code:
 
