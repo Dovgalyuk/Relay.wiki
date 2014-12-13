@@ -253,12 +253,12 @@ The result of operation can be stored in eny 8-bit register.
 
 Format:
 
-    OP Gd, Gs1, Gs2
+    OP Gd, Gs1, Op2
 
 * OP - operation to calculate
 * Gd - destination register
 * Gs1 - first operand
-* Gs2 - second operand - register or 3-bit immediate value
+* Op2 - second operand - register or 3-bit immediate value
 
 Instruction code:
 
@@ -283,43 +283,43 @@ ALU supports the following binary operations that are encoded by 'a' field of th
 
 Semantics of the operations:
 
-    Gs2 value for all operations:
+    Op2 value for all operations:
         if (i == 0)
-            Gs2 = Reg[yyy]
+            Op2 = Reg[yyy]
         else
-            Gs2 = yyy
+            Op2 = yyy
     ADC (code 000):
-        Gd = (Gs1 + Gs2 + CY) & 0xff
-        CY = (Gs1 + Gs2 + CY) >> 8
+        Gd = (Gs1 + Op2 + CY) & 0xff
+        CY = (Gs1 + Op2 + CY) >> 8
         Z = Gd == 0
         S = Gd >> 7
     ADD (code 001):
-        Gd = (Gs1 + Gs2) & 0xff
-        CY = (Gs1 + Gs2) >> 8
+        Gd = (Gs1 + Op2) & 0xff
+        CY = (Gs1 + Op2) >> 8
         Z = Gd == 0
         S = Gd >> 7
     SBC (code 010):
-        Gd = (Gs1 - Gs2 - CY) & 0xff
-        CY = ((Gs1 - Gs2 - CY) >> 8) & 0x1
+        Gd = (Gs1 - Op2 - CY) & 0xff
+        CY = ((Gs1 - Op2 - CY) >> 8) & 0x1
         Z = Gd == 0
         S = Gd >> 7
     SUB (code 011):
-        Gd = (Gs1 - Gs2) & 0xff
-        CY = ((Gs1 - Gs2) >> 8) & 0x1
+        Gd = (Gs1 - Op2) & 0xff
+        CY = ((Gs1 - Op2) >> 8) & 0x1
         Z = Gd == 0
         S = Gd >> 7
     AND (code 100):
-        Gd = Gs1 & Gs2
+        Gd = Gs1 & Op2
         CY = 0
         Z = Gd == 0
         S = Gd >> 7
     OR (code 101):
-        Gd = Gs1 | Gs2
+        Gd = Gs1 | Op2
         CY = 0
         Z = Gd == 0
         S = Gd >> 7
     XOR (code 110):
-        Gd = Gs1 ^ Gs2
+        Gd = Gs1 ^ Op2
         CY = 0
         Z = Gd == 0
         S = Gd >> 7
