@@ -1,3 +1,8 @@
+== 2014-12-30 Components supply ==
+
+I've got some components for building of the next block: switches, LEDs, switches for ROM, power supply.
+I also bought brass plates for making signs.
+
 == 2014-12-07 Clock generator ==
 Started experimenting on clock generator.
 I designed a scheme which consists of 2 relays and RC circuits:
