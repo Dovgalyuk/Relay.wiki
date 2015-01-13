@@ -27,6 +27,7 @@ CPU has 3 flags:
 The computer has the following instructions' classes:
 
 * HALT
+* NOP
 * MOV-8
 * MOV-12
 * MOV-Imm8
@@ -34,6 +35,7 @@ The computer has the following instructions' classes:
 * LOAD
 * STORE
 * ALU operation
+* INC
 * CALL
 * JUMP
 
@@ -65,7 +67,15 @@ This class consists of a single instruction, which stops the clock and thus stop
 
 Intruction code:
 
-    00000000 0-------
+    0000001- --------
+
+=== NOP ===
+
+Does nothing.
+
+Intruction code:
+
+    0000000- --------
 
 === MOV-8 ===
 
