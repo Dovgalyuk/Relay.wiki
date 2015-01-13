@@ -389,3 +389,24 @@ Semantics of the operations:
         CY = Gs[0]
         Z = Gd == 0
         S = Gd >> 7
+
+=== INC ===
+
+This operation increments one of 12-bit registers.
+It reuses hardware incrementer to make it fast.
+
+Format:
+
+    INC W
+
+* W - register to increment
+
+Instruction code:
+
+    000001dd --------
+
+* d - incremented register code
+
+Semantics of the operations:
+
+    W = (W + 1)[0:11]
