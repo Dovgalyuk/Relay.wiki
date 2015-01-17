@@ -1,3 +1,8 @@
+== 2014-01-17 Farewell to INC and MOV12Imm ==
+
+I decided not to implement INC W and MOV P, Imm12 instructions.
+These are almost useless because of Ph:Imm addressing for LOAD/STORE functions.
+
 == 2014-01-10 PCBs for ROM ==
 
 I recieved PCBs that I ordered on the factory in China.
