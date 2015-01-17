@@ -31,11 +31,9 @@ The computer has the following instructions' classes:
 * MOV-8
 * MOV-12
 * MOV-Imm8
-* MOV-Imm12
 * LOAD
 * STORE
 * ALU operation
-* INC
 * CALL
 * JUMP
 
@@ -142,25 +140,6 @@ Instruction code:
 Semantics:
 
     Gd := Imm8
-
-=== MOV-Imm12 ===
-
-This instruction loads 12-bit immediate address into 12-bit M or LR register.
-
-Format:
-
-    MOV Pd, Imm12
-
-Instruction code:
-
-    011diiii iiiiiiii
-
-* d - code of Pd register
-* i - immediate value Imm12
-
-Semantics:
-
-    Pd := Imm12
 
 === LOAD ===
 
@@ -390,6 +369,8 @@ Semantics of the operations:
         Z = Gd == 0
         S = Gd >> 7
 
+== Obsolete instructions ==
+
 === INC ===
 
 This operation increments one of 12-bit registers.
@@ -410,3 +391,23 @@ Instruction code:
 Semantics of the operations:
 
     W = (W + 1)[0:11]
+
+=== MOV-Imm12 ===
+
+This instruction loads 12-bit immediate address into 12-bit M or LR register.
+
+Format:
+
+    MOV Pd, Imm12
+
+Instruction code:
+
+    011diiii iiiiiiii
+
+* d - code of Pd register
+* i - immediate value Imm12
+
+Semantics:
+
+    Pd := Imm12
+
