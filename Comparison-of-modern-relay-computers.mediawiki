@@ -37,7 +37,7 @@
 |-
 |Memory pointer||4 8-bit (*)||1 16-bit||-||1 16-bit|| - ||2 12-bit ||. ||. ||. ||. ||. || 8 8-bit
 |-
-|Other registers||. ||1 16-bit||-||1 16-bit||11 2-bit||1 12-bit ||. ||3-bit PC || 8-bit PC, 1-bit carry, 4-bit output ||. ||. || 12-bit PC
+|Other registers||. ||1 16-bit||. ||1 16-bit||11 2-bit||1 12-bit ||. ||3-bit PC || 8-bit PC, 1-bit carry, 4-bit output ||. ||. || 12-bit PC
 |-
 |Total ||8 8-bit (*)||8 8-bit||3 8-bit||8 8-bit||15 2-bit||3 8-bit, 3 12-bit || 5 8-bit ||. || 3 || 3 8-bit || 16 11-bit || 8 8-bit, 12-bit PC, 8-bit shadow ALU output
 |-
