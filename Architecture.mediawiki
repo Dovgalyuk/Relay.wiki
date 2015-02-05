@@ -5,16 +5,10 @@ Computer has Harvard architecture. Program is stored in memory with 16-bit data 
 CPU has the following registers:
 
 * A,B,C,D - 8-bit general purpose registers
-* M(M1|M0) - (Memory) 16-bit register for memory access
-* L(L1|L0) - (Link) 16-bit register for subroutines return address and memory access
-* PC - 12-bit program counter
-
-Parts of M and L registers can be also used as 8 bit registers. They have the following notations:
-
-* M1 and L1 for 8 most significant bits. Only 4 LSB bits are used for memory access.
-* M0 and L0 for 8 least significant bits
-
-C and D registers can also be joined into single 16-bit register, which 12/16 LSB can be transferred to/from other 12/16-bit registers.
+* M0 - (Memory) 8-bit register for memory access
+* M1 - (Memory) 8-bit register for memory access
+* L - (Link) 8-bit register for subroutines return address and memory access
+* PC - 8-bit program counter
 
 CPU has 3 flags:
 
@@ -28,9 +22,8 @@ The computer has the following instructions' classes:
 
 * HALT
 * NOP
-* MOV-8
-* MOV-12
-* MOV-Imm8
+* MOV
+* MOV-Imm
 * LOAD
 * STORE
 * ALU operation
@@ -49,15 +42,9 @@ ALU operations also performs loading of source values into it's internal registe
 
 Instructions can have the following parameters:
 
-* G - one of eight 8-bit registers (A, B, C, D, M1, M0, L1, L0)
-* W - one of four 12-bit registers (CD, M, L, PC)
-* P - one of two 12-bit pointers (M, L)
-* Imm - immediate value (8 or 12 bits depending on instruction)
-
-Encoding of P register:
-
-* 0 - M
-* 1 - L
+* G - one of eight 8-bit registers (A, B, C, D, M0, M1, L, PC)
+* P - one of 8-bit memory pointers (M0, M1, L, PC)
+* Imm - immediate value (number of bits depends on instruction)
 
 === HALT ===
 
@@ -95,34 +82,13 @@ Semantics:
     Gd := Gs
 
 The result of assignment register to itself is undefined.
-
-=== MOV-12 ===
-
-These instructions perform copying of one 12/16-bit address register to another.
-
-Format:
-
-    MOV Wd, Ws
-
-Instruction code:
-
-    00000-dd 11-ss---
-
-* d - code of Wd register
-* s - code of Ws register
-
-Semantics:
-
-    Wd := Ws
-
 When PC is read, then address of next instruction is read.
-The result of assignment register to itself is undefined.
 
 Simplified mnemonics:
 
 * RET - MOV PC, L
 
-=== MOV-Imm8 ===
+=== MOV-Imm ===
 
 This instruction loads 8-bit immediate value into 8-bit register.
 
@@ -368,46 +334,3 @@ Semantics of the operations:
         CY = Gs[0]
         Z = Gd == 0
         S = Gd >> 7
-
-== Obsolete instructions ==
-
-=== INC ===
-
-This operation increments one of 12-bit registers.
-It reuses hardware incrementer to make it fast.
-
-Format:
-
-    INC W
-
-* W - register to increment
-
-Instruction code:
-
-    000001dd --------
-
-* d - incremented register code
-
-Semantics of the operations:
-
-    W = (W + 1)[0:11]
-
-=== MOV-Imm12 ===
-
-This instruction loads 12-bit immediate address into 12-bit M or LR register.
-
-Format:
-
-    MOV Pd, Imm12
-
-Instruction code:
-
-    011diiii iiiiiiii
-
-* d - code of Pd register
-* i - immediate value Imm12
-
-Semantics:
-
-    Pd := Imm12
-
