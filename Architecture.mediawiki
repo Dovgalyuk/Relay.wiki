@@ -23,12 +23,12 @@ The computer has the following instructions' classes:
 * HALT
 * NOP
 * MOV
-* MOV-Imm
 * LOAD
 * STORE
 * ALU operation
 * CALL
 * JUMP
+* MOV-Imm
 
 All instructions have the same width of 16 bits.
 
@@ -61,32 +61,6 @@ Does nothing.
 Intruction code:
 
     0000000- --------
-
-=== MOV-8 ===
-
-These instructions perform copying of one 8-bit register to another.
-
-Format:
-
-    MOV Gd, Gs
-
-Instruction code:
-
-    00000ddd 10sss---
-
-* d - code of Gd register
-* s - code of Gs register
-
-Semantics:
-
-    Gd := Gs
-
-The result of assignment register to itself is undefined.
-When PC is read, then address of next instruction is read.
-
-Simplified mnemonics:
-
-* RET - MOV PC, L
 
 === MOV-Imm ===
 
@@ -157,7 +131,7 @@ Format:
 
 Instruction code:
 
-    1111aaaa aaaaaaaa
+    1111-111 aaaaaaaa
 
 * a - immediate value of subroutine address
 
@@ -172,11 +146,11 @@ Performs conditional or unconditional jump to the specified address.
 
 Format:
 
-    JMP Cond, Imm
+    JMP [Cond,] Imm
 
 There are the following possible conditions:
 
-* 000: A - jump always
+* 000: A / empty - jump always
 * 001: Z - jump if zero (Z=1)
 * 010: NS - jump if positive (S=0)
 * 011: C - jump if carry (C=1)
@@ -188,7 +162,7 @@ NC, NZ, and NS codes are inverted versions of C, Z, and S respectively.
 
 Instruction code:
 
-    1cccaaaa aaaaaaaa
+    1ccc-111 aaaaaaaa
 
 * c - code of jump condition
 * a - immediate address
@@ -200,6 +174,46 @@ Semantics:
 Simplified mnemonic:
 
 * JMP Imm - JMP A, Imm
+
+=== MOV ===
+
+These instructions perform copying of one 8-bit register to another.
+There is a condition field which enables conditional execution of this instruction.
+
+Format:
+
+    MOV [Cond,] Gd, Gs
+
+There are the following possible conditions:
+
+* 000: A / empty - assign always
+* 001: Z - assign if zero (Z=1)
+* 010: NS - assign if positive (S=0)
+* 011: C - assign if carry (C=1)
+* 100: NC - assign if not carry (C=0)
+* 101: S - assign if negative (S=1)
+* 110: NZ - assign if not zero (Z=0)
+
+NC, NZ, and NS codes are inverted versions of C, Z, and S respectively.
+
+Instruction code:
+
+    1ccc-ddd --sss---
+
+* d - code of Gd register
+* s - code of Gs register
+
+Semantics:
+
+    if (cond) Gd := Gs
+
+The result of assignment register to itself is undefined.
+When PC is read, then address of next instruction is read.
+
+Simplified mnemonics:
+
+* RET [Cond] - MOV [Cond,] PC, L
+* MOV Gd, Gs - MOV A, Gd, Gs
 
 === Binary ALU operations ===
 
