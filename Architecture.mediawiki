@@ -8,7 +8,7 @@ CPU has the following registers:
 * M0 - (Memory) 8-bit register for memory access
 * M1 - (Memory) 8-bit register for memory access
 * L - (Link) 8-bit register for subroutines return address and memory access
-* PC - 8-bit program counter
+* P - 8-bit program counter
 
 CPU has 3 flags:
 
@@ -42,8 +42,8 @@ ALU operations also performs loading of source values into it's internal registe
 
 Instructions can have the following parameters:
 
-* G - one of eight 8-bit registers (A, B, C, D, M0, M1, L, PC)
-* P - one of 8-bit memory pointers (M0, M1, L, PC)
+* G - one of eight 8-bit registers (A, B, C, D, M0, M1, L, P)
+* P - one of 8-bit memory pointers (M0, M1, L, P)
 * Imm - immediate value (number of bits depends on instruction)
 
 === HALT ===
@@ -52,7 +52,7 @@ This class consists of a single instruction, which stops the clock and thus stop
 
 Intruction code:
 
-    0000001- --------
+    00010--- --------
 
 === NOP ===
 
@@ -60,11 +60,11 @@ Does nothing.
 
 Intruction code:
 
-    0000000- --------
+    00000--- --------
 
 === LOAD ===
 
-Loads 8-bit register from memory pointed by 12-bit pointer.
+Loads single register from memory pointed by 8-bit pointer.
 
 Format:
 
@@ -72,7 +72,7 @@ Format:
 
 Instruction code:
 
-    010a0ddd 1-------
+    00101ddd -----aaa
 
 * a - code of address register P
 * d - code of destination register G
@@ -81,11 +81,11 @@ Semantics:
 
     G := Mem[P]
 
-Result of reading of M1/M0 through M or LR1/LR0 through LR is undefined.
+Result of reading of register through itself is undefined.
 
 === STORE ===
 
-Stores 8-bit register into memory at the address stored in 12-bit pointer.
+Stores 8-bit register into memory at the address stored in 8-bit pointer.
 
 Format:
 
@@ -93,7 +93,7 @@ Format:
 
 Instruction code:
 
-    010a1sss 1-------
+    00111sss -----aaa
 
 * a - code of address register P
 * s - code of source register G
@@ -119,7 +119,7 @@ Instruction code:
 Semantics:
 
     L := PC + 1
-    PC := Imm
+    P := Imm
 
 === JUMP ===
 
@@ -150,7 +150,7 @@ Instruction code:
 
 Semantics:
 
-    IF (cond) PC := Imm
+    IF (cond) P := Imm
 
 Simplified mnemonic:
 
@@ -199,7 +199,7 @@ Format:
 
 Instruction code:
 
-    -----ddd --sss---
+    00011ddd -----sss
 
 * d - code of Gd register
 * s - code of Gs register
@@ -209,11 +209,11 @@ Semantics:
     Gd := Gs
 
 The result of assignment register to itself is undefined.
-When PC is read, then address of next instruction is read.
+When P is read, then address of next instruction is read.
 
 Simplified mnemonics:
 
-* RET - MOV PC, L
+* RET - MOV P, L
 
 === Binary ALU operations ===
 
@@ -231,12 +231,12 @@ Format:
 
 Instruction code:
 
-    001ibddd bbxxxyyy
+    01bbbddd ixxxYyyy
 
 * b - code of operation
 * d - code of destination register
 * x - code of the first operand
-* y - code of the second operand
+* Yy - code of the second operand
 * i - immediate version
 
 ALU supports the following binary operations that are encoded by 'a' field of the instruction code:
@@ -256,7 +256,7 @@ Semantics of the operations:
         if (i == 0)
             Op2 = Reg[yyy]
         else
-            Op2 = yyy
+            Op2 = Yyyy
     ADC (code 000):
         Gd = (Gs1 + Op2 + CY) & 0xff
         CY = (Gs1 + Op2 + CY) >> 8
@@ -308,7 +308,7 @@ Format:
 
 Instruction code:
 
-    001-1ddd 11sssuu0
+    01111ddd -sss-uu0
 
 * d - destination register code
 * s - source register code
