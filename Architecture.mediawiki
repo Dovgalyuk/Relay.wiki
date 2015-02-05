@@ -62,25 +62,6 @@ Intruction code:
 
     0000000- --------
 
-=== MOV-Imm ===
-
-This instruction loads 8-bit immediate value into 8-bit register.
-
-Format:
-
-    MOV Gd, Imm8
-
-Instruction code:
-
-    00001ddd iiiiiiii
-
-* d - code of Gd register
-* i - immediate value Imm8
-
-Semantics:
-
-    Gd := Imm8
-
 === LOAD ===
 
 Loads 8-bit register from memory pointed by 12-bit pointer.
@@ -175,14 +156,22 @@ Simplified mnemonic:
 
 * JMP Imm - JMP A, Imm
 
-=== MOV ===
+=== MOV-Imm ===
 
-These instructions perform copying of one 8-bit register to another.
+This instruction loads 8-bit immediate value into 8-bit register.
 There is a condition field which enables conditional execution of this instruction.
 
 Format:
 
-    MOV [Cond,] Gd, Gs
+    MOV [Cond,] Gd, Imm8
+
+Instruction code:
+
+    1ccc-ddd iiiiiiii
+
+* c - condition
+* d - code of Gd register
+* i - immediate value Imm8
 
 There are the following possible conditions:
 
@@ -196,24 +185,35 @@ There are the following possible conditions:
 
 NC, NZ, and NS codes are inverted versions of C, Z, and S respectively.
 
+Semantics:
+
+    if (cond) Gd := Imm8
+
+=== MOV ===
+
+These instructions perform copying of one 8-bit register to another.
+
+Format:
+
+    MOV Gd, Gs
+
 Instruction code:
 
-    1ccc-ddd --sss---
+    -----ddd --sss---
 
 * d - code of Gd register
 * s - code of Gs register
 
 Semantics:
 
-    if (cond) Gd := Gs
+    Gd := Gs
 
 The result of assignment register to itself is undefined.
 When PC is read, then address of next instruction is read.
 
 Simplified mnemonics:
 
-* RET [Cond] - MOV [Cond,] PC, L
-* MOV Gd, Gs - MOV A, Gd, Gs
+* RET - MOV PC, L
 
 === Binary ALU operations ===
 
