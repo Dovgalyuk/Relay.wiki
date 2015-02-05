@@ -1,6 +1,6 @@
 {| class="wikitable" style="width:70%"
 !style="width:10%" |
-!style="width:10%" | [https://sourceforge.net/p/relay A fistful of relays]
+!style="width:10%" | [https://github.com/Dovgalyuk/Relay A fistful of relays]
 !style="width:10%" | Harry Porter's
 !style="width:10%" | [http://www.electronixandmore.com/projects/relaycomputertwo/index.html Relay computer two]
 !style="width:10%" | RC-3
@@ -35,7 +35,7 @@
 |-
 |ALU input/output||8 8-bit (*)||4 8-bit||3 8-bit||4 8-bit||6 2-bit||3 8-bit ||. ||. ||. || 2 8-bit ||. || 8 8-bit
 |-
-|Memory pointer||2 12-bit (*)||1 16-bit||-||1 16-bit|| - ||2 12-bit ||. ||. ||. ||. ||. || 8 8-bit
+|Memory pointer||4 8-bit (*)||1 16-bit||-||1 16-bit|| - ||2 12-bit ||. ||. ||. ||. ||. || 8 8-bit
 |-
 |Other registers||-||1 16-bit||-||1 16-bit||11 2-bit||1 12-bit ||. ||3-bit PC || 8-bit PC, 1-bit carry, 4-bit output ||. ||. || 12-bit PC
 |-
@@ -51,7 +51,7 @@
 |-
 ! !!colspan=12|Memory
 |-
-| Address bus width || 12 program + 12 data (*) || 16 program/data || 16 program/data || 16 program/data || - || 16 program/data || 4 data (12 bytes of memory on capacitors) + 4 program (16 bytes on dip switches) || 3 program + 2 data || 8 program + 8 data || 8 program + 8 data || 11 program || 12 program, 9 data, 8 IO
+| Address bus width || 8 program + 8 data (*) || 16 program/data || 16 program/data || 16 program/data || - || 16 program/data || 4 data (12 bytes of memory on capacitors) + 4 program (16 bytes on dip switches) || 3 program + 2 data || 8 program + 8 data || 8 program + 8 data || 11 program || 12 program, 9 data, 8 IO
 |-
 | Installed memory || . || . || . || . || . || . || . || . || . ||. ||. ||
 |-
