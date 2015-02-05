@@ -6,7 +6,7 @@ With clock rate 5Hz it will take 0.2*10*256 = 512 seconds to execute them all. T
 That's why there is no need to have larger bus. Anyway, I can always add some segment registers to switch between memory banks.
 
 Such a simplification will lead to removing 12/16-bit commands and reworking some of the currently created schemes.
-I'll probably get rid of one GPR and reuse it as PC. That would also simplify everything. Probably ALU could be used instead of separate incrementer.
+I'll probably get rid of one GPR and reuse it as PC. That would also simplify everything.
 And I also should find something to rework LOAD/STORE instructions.
 
 == 2015-01-17 Farewell to INC and MOV12Imm ==
