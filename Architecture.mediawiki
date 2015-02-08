@@ -5,10 +5,10 @@ Computer has Harvard architecture. Program is stored in memory with 16-bit data 
 CPU has the following registers:
 
 * A,B,C,D - 8-bit general purpose registers
-* M0 - (Memory) 8-bit register for memory access
-* M1 - (Memory) 8-bit register for memory access
+* E - (Memory) 8-bit register for memory access
+* M - (Memory) 8-bit register for memory access
 * L - (Link) 8-bit register for subroutines return address and memory access
-* P - 8-bit program counter
+* PC - 8-bit program counter
 
 CPU has 3 flags:
 
@@ -42,8 +42,8 @@ ALU operations also performs loading of source values into it's internal registe
 
 Instructions can have the following parameters:
 
-* G - one of eight 8-bit registers (A, B, C, D, M0, M1, L, P)
-* P - one of 8-bit memory pointers (M0, M1, L, P)
+* G - one of eight 8-bit registers (A, B, C, D, E, M, L, PC)
+* P - one of 8-bit memory pointers (E, M, L, PC)
 * Imm - immediate value (number of bits depends on instruction)
 
 === HALT ===
@@ -209,11 +209,11 @@ Semantics:
     Gd := Gs
 
 The result of assignment register to itself is undefined.
-When P is read, then address of next instruction is read.
+When PC is read, then address of next instruction is read.
 
 Simplified mnemonics:
 
-* RET - MOV P, L
+* RET - MOV PC, L
 
 === Binary ALU operations ===
 
