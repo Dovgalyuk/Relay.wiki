@@ -5,8 +5,8 @@ Computer has Harvard architecture. Program is stored in memory with 16-bit data 
 CPU has the following registers:
 
 * A,B,C,D - 8-bit general purpose registers
-* E - (Memory) 8-bit register for memory access
 * M - (Memory) 8-bit register for memory access
+* S - (Memory) 8-bit register for memory access
 * L - (Link) 8-bit register for subroutines return address and memory access
 * PC - 8-bit program counter
 
@@ -42,8 +42,8 @@ ALU operations also performs loading of source values into it's internal registe
 
 Instructions can have the following parameters:
 
-* G - one of eight 8-bit registers (A, B, C, D, E, M, L, PC)
-* P - one of 8-bit memory pointers (E, M, L, PC)
+* G - one of eight 8-bit registers (A, B, C, D, M, S, L, PC)
+* P - one of 8-bit memory pointers (M, S, L, PC)
 * Imm - immediate value (number of bits depends on instruction)
 
 === HALT ===
@@ -108,18 +108,29 @@ Calls subroutine specified with it's address.
 
 Format:
 
-    CALL Imm
+    CALL [Cond,] Imm
+
+There are the following possible conditions:
+
+* 000: A / empty - jump always
+* 001: Z - jump if zero (Z=1)
+* 010: NS - jump if positive (S=0)
+* 011: C - jump if carry (C=1)
+* 100: NC - jump if not carry (C=0)
+* 101: S - jump if negative (S=1)
+* 110: NZ - jump if not zero (Z=0)
 
 Instruction code:
 
-    1111-111 aaaaaaaa
+    1ccc1111 aaaaaaaa
 
+* c - code of jump condition
 * a - immediate value of subroutine address
 
 Semantics:
 
-    L := PC + 1
-    P := Imm
+    if (cond) L := PC + 1
+    if (cond) P := Imm
 
 === JUMP ===
 
@@ -143,14 +154,14 @@ NC, NZ, and NS codes are inverted versions of C, Z, and S respectively.
 
 Instruction code:
 
-    1ccc-111 aaaaaaaa
+    1ccc0111 aaaaaaaa
 
 * c - code of jump condition
 * a - immediate address
 
 Semantics:
 
-    IF (cond) P := Imm
+    if (cond) P := Imm
 
 Simplified mnemonic:
 
@@ -167,7 +178,7 @@ Format:
 
 Instruction code:
 
-    1ccc-ddd iiiiiiii
+    1ccc0ddd iiiiiiii
 
 * c - condition
 * d - code of Gd register
