@@ -83,6 +83,25 @@ Semantics:
 
 Result of reading of register through itself is undefined.
 
+=== LOAD-Imm ===
+
+Loads single register from memory pointed by 8-bit absolute address.
+
+Format:
+
+    LOAD G, Imm
+
+Instruction code:
+
+    00100ddd iiiiiiii
+
+* i - immediate address
+* d - code of destination register G
+
+Semantics:
+
+    G := Mem[Imm]
+
 === STORE ===
 
 Stores 8-bit register into memory at the address stored in 8-bit pointer.
@@ -101,6 +120,25 @@ Instruction code:
 Semantics:
 
     Mem[P] := G
+
+=== STORE-Imm ===
+
+Stores 8-bit register into memory at the address specified in the instruction.
+
+Format:
+
+    STORE G, Imm
+
+Instruction code:
+
+    00110sss iiiiiiii
+
+* i - immediate address
+* s - code of source register G
+
+Semantics:
+
+    Mem[Imm] := G
 
 === CALL ===
 
