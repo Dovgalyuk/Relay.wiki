@@ -1,7 +1,7 @@
 {| class="wikitable" style="width:70%"
 !style="width:10%" |
 !style="width:10%" | [https://github.com/Dovgalyuk/Relay A fistful of relays]
-!style="width:10%" | Harry Porter's
+!style="width:10%" | [http://web.cecs.pdx.edu/~harry/Relay/ Harry Porter's]
 !style="width:10%" | [http://www.electronixandmore.com/projects/relaycomputertwo/index.html Relay computer two]
 !style="width:10%" | [http://www.computerculture.org/projects/rc3/ RC-3]
 !style="width:10%" | Simon
