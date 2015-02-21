@@ -3,7 +3,7 @@
 !style="width:10%" | [https://github.com/Dovgalyuk/Relay A fistful of relays]
 !style="width:10%" | Harry Porter's
 !style="width:10%" | [http://www.electronixandmore.com/projects/relaycomputertwo/index.html Relay computer two]
-!style="width:10%" | RC-3
+!style="width:10%" | [http://www.computerculture.org/projects/rc3/ RC-3]
 !style="width:10%" | Simon
 !style="width:10%" | [http://www.nablaman.com/relay Zusie]
 !style="width:10%" | [http://www.northdownfarm.co.uk/rory/tim/tim-8.htm TIM]
