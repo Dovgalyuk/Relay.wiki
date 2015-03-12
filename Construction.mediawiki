@@ -63,13 +63,13 @@ Relays required for registers:
 |8
 |-
 |Data enable
-|16
+|32
 |-
 |Address enable
 |8
 |-
 !Total
-!96
+!112
 |}
 
 Registers board:
