@@ -34,8 +34,11 @@ Relays required for ALU components:
 |CY storage
 |3
 |-
+|ALU enable
+|4
+|-
 !Total
-!88
+!92
 |}
 
 ALU board:
