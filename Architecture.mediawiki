@@ -280,12 +280,13 @@ Format:
 
 Instruction code:
 
-    01bbbddd ixxxYyyy
+    01bbbddd ixxxryyy
 
 * b - code of operation
 * d - code of destination register
 * x - code of the first operand
-* Yy - code of the second operand
+* y - code of the second operand
+* r - write back the result to the destination register
 * i - immediate version
 
 ALU supports the following binary operations that are encoded by 'a' field of the instruction code:
@@ -307,40 +308,42 @@ Semantics of the operations:
         else
             Op2 = Yyyy
     ADC (code 000):
-        Gd = (Gs1 + Op2 + CY) & 0xff
+        Res = (Gs1 + Op2 + CY) & 0xff
         CY = (Gs1 + Op2 + CY) >> 8
-        Z = Gd == 0
-        S = Gd >> 7
+        Z = Res == 0
+        S = Res >> 7
     ADD (code 001):
-        Gd = (Gs1 + Op2) & 0xff
+        Res = (Gs1 + Op2) & 0xff
         CY = (Gs1 + Op2) >> 8
-        Z = Gd == 0
-        S = Gd >> 7
+        Z = Res == 0
+        S = Res >> 7
     SBC (code 010):
-        Gd = (Gs1 - Op2 - CY) & 0xff
+        Res = (Gs1 - Op2 - CY) & 0xff
         CY = ((Gs1 - Op2 - CY) >> 8) & 0x1
-        Z = Gd == 0
-        S = Gd >> 7
+        Z = Res == 0
+        S = Res >> 7
     SUB (code 011):
-        Gd = (Gs1 - Op2) & 0xff
+        Res = (Gs1 - Op2) & 0xff
         CY = ((Gs1 - Op2) >> 8) & 0x1
-        Z = Gd == 0
-        S = Gd >> 7
+        Z = Res == 0
+        S = Res >> 7
     AND (code 100):
-        Gd = Gs1 & Op2
+        Res = Gs1 & Op2
         CY = 0
-        Z = Gd == 0
-        S = Gd >> 7
+        Z = Res == 0
+        S = Res >> 7
     OR (code 101):
-        Gd = Gs1 | Op2
+        Res = Gs1 | Op2
         CY = 0
-        Z = Gd == 0
-        S = Gd >> 7
+        Z = Res == 0
+        S = Res >> 7
     XOR (code 110):
-        Gd = Gs1 ^ Op2
+        Res = Gs1 ^ Op2
         CY = 0
-        Z = Gd == 0
-        S = Gd >> 7
+        Z = Res == 0
+        S = Res >> 7
+    if (r)
+        Gd = Res
 
 === Unary ALU operations ===
 
@@ -357,11 +360,12 @@ Format:
 
 Instruction code:
 
-    01111ddd -sss-uu0
+    01111ddd -sssruu0
 
 * d - destination register code
 * s - source register code
 * u - code of operation to perform
+* r - write back the result to the destination register
 
 Unary operations are the following:
 
@@ -375,25 +379,27 @@ There are no shift left operations, because they can be simulated with ADD/ADC i
 Semantics of the operations:
 
     NOT (code 00):
-        Gd = ~Gs
+        Res = ~Gs
         CY = 0
-        Z = Gd == 0
-        S = Gd >> 7
+        Z = Res == 0
+        S = Res >> 7
     ROR (code 01):
-        Gd[0:6] = Gs[1:7]
-        Gd[7] = Gs[0]
+        Res[0:6] = Gs[1:7]
+        Res[7] = Gs[0]
         CY = 0
-        Z = Gd == 0
-        S = Gd >> 7
+        Z = Res == 0
+        S = Res >> 7
     SHR (code 10):
-        Gd[0:6] = Gs[1:7]
-        Gd[7] = 0
+        Res[0:6] = Gs[1:7]
+        Res[7] = 0
         CY = Gs[0]
-        Z = Gd == 0
+        Z = Res == 0
         S = 0
     RCR (code 11):
-        Gd[0:6] = Gs[1:7]
-        Gd[7] = CY
+        Res[0:6] = Gs[1:7]
+        Res[7] = CY
         CY = Gs[0]
-        Z = Gd == 0
-        S = Gd >> 7
+        Z = Res == 0
+        S = Res >> 7
+    if (r)
+        Gd = Res
