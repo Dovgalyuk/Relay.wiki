@@ -274,7 +274,7 @@ Format:
     OP Gd, Gs1, Op2
 
 * OP - operation to calculate
-* Gd - destination register
+* Gd - destination register, or F when the result is not saved
 * Gs1 - first operand
 * Op2 - second operand - register or 3-bit immediate value
 
@@ -345,6 +345,10 @@ Semantics of the operations:
     if (r)
         Gd = Res
 
+Simplified mnemonics:
+
+* CMP Op1, Op2 - SUB F, Op1, Op2
+
 === Unary ALU operations ===
 
 Unary operations can be performed on any of 8-bit registers.
@@ -355,7 +359,7 @@ Format:
     OP Gd, Gs
 
 * OP - operation to calculate
-* Gd - destination register
+* Gd - destination register, or F when the result is not saved
 * Gs - operand (source) register
 
 Instruction code:
