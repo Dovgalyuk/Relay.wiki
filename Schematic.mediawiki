@@ -6,7 +6,7 @@ Schematic for representing the relays was taken from Harry Porter's page:
 
 [[ABCD registers]]
 
-[[ML registers]]
+[[Address registers]]
 
 [[ALU]]
 
