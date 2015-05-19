@@ -1,8 +1,10 @@
-M and L registers have equivalent schematics.
-Each half of the registers (M0, M1, L0, L1) one can be connected either to D1, D2, or A data buses.
+M, S, L, and PC registers can be connected to the data or address bus.
+All these registers have equivalent schematics.
 
-M1 and L1 could be connected to A1, and M0, L0 - to A0.
+L register is used to store the return address for CALL/RET instructions.
+
+PC is the instructions counter.
 
 Contacts in storage relays are connected in parallel to improve reliability.
 
-[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/Register%20ML.png]]
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Register%20MSLPC.png]]
