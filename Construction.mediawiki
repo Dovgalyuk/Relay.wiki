@@ -70,6 +70,12 @@ Relays required for registers:
 |-
 !Total
 !112
+|-
+|Without PC
+|97
+|-
+|Program counter
+|15
 |}
 
 Registers board:
