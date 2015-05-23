@@ -237,6 +237,14 @@ Some of them were caused by bad soldering (i.e. myself).
 And others were really strange.
 First one was caused by twisted wires inside the relay. I fixed it by switching inputs of corresponding pins.
 
+== 2013-03-17 Kilian Leonhardt's relay computer ==
+
+Kilian Leonhardt's relay computer: <http://www.relaiscomputer.de>
+Built in 2001, consists of 1500 relays.
+This site contains description of the computer in German.
+
+[[http://www.relaiscomputer.de/pics/pic12.jpg]]
+
 == 2013-03-09 1 bit sum ==
 Soldered 1-bit adder module. Now I can get the result of adding two 1-bit numbers and CY selected by the input switches.
 
@@ -252,11 +260,6 @@ Found possible backfeeds in ALU schemes. When input register is connected to the
 
 This bug may be fixed by creating a "copy" of the result value and input value for shifter by using spare switches of the relays.
 
-== 2013-02-25 Another supply of components ==
-Read the building log of RC-3 relay computer and understood, that I forgot about relay protection.
-
-That is why I had to buy 100 1N4448 diodes and ammeter. I also bought 100 4.3k resistors for panel LEDs that do not have internal ones.
-
 == 2013-02-27 Edmund Berkeley's Simon Relay Processor ==
 
 The following site contains description and schematic of another relay-based processor.
@@ -269,6 +272,11 @@ It was created in 1950s and can be used to demonstrate principles and architectu
 Here is the description taken from the site: "Simon is a Harvard architecture machine constructed from relays. The program is executed directly from paper tape. In these regards it was behind the state-of-the-art as several electronic stored-program machines were under design or construction by the late 1940s. The main data registers and ALU are 2 bits wide, data input is via either the paper tape or 5 toggle switches, output is via 5 lamps.
 
 As an educational instrument, Simon was directed more towards the electrical implementation of logic than towards programming. As such, and as a minimal machine, programmibility is rather limited. The one saving grace may be that the program can be quite long (limited only by paper tape handling), a feature that certainly would not have been feasible in an attempt to make an inexpensive stored-program machine at the time."
+
+== 2013-02-25 Another supply of components ==
+Read the building log of RC-3 relay computer and understood, that I forgot about relay protection.
+
+That is why I had to buy 100 1N4448 diodes and ammeter. I also bought 100 4.3k resistors for panel LEDs that do not have internal ones.
 
 == 2013-02-24 RC-3 relay computer ==
 
