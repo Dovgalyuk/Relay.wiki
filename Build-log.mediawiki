@@ -287,4 +287,7 @@ First components for the computer:
 This projects was created to describe building of retro-style relay computer.
 I was inspired by the following implementations of relay computers:
 http://web.cecs.pdx.edu/~harry/Relay/
+
+[[http://web.cecs.pdx.edu/~harry/Relay/index-Thumbnails/0.jpg]]
+
 http://www.electronixandmore.com/projects/relaycomputertwo/index.html
