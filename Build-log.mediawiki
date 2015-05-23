@@ -186,6 +186,14 @@ Suddenly noticed, that first entry in this blog is dated 27-11-2012.
 
 Now I've almost completed ALU module and made rough design of other components of the computer.
 
+== 2013-11-26 TIM relay computer ==
+
+TIM relay computer: <http://www.northdownfarm.co.uk/rory/tim/tim-8.htm>
+It consists of 152 relays and controlled by punch tape and DIP switches.
+This computer is the "smallest Turing complete relay computers in the world by relay count (with maybe the exception of the 'DUO Premium')".
+
+[[http://www.northdownfarm.co.uk/rory/tim/P1110106.JPG]]
+
 == 2013-11-04 Soldered subtractor module ==
 Today I finished soldering of the subtractor module.
 
