@@ -1,3 +1,10 @@
+== 2015-05-23 Testing results on new relays supply ==
+
+Me and my colleagues tested all new relays. 
+2 of 40 has one unrealiable contact each.
+And they actually have white control LED. 
+Now I can differentiate relays in control block by functions and LED color.
+
 == 2015-05-23 Ian Gordon's relay computer ==
 
 I recently googled information about other relay computers and found work-in-progress project by Ian Gordon.
