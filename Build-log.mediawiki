@@ -1,3 +1,9 @@
+== 2015-05-24 Relay discussion on StackExchange ==
+
+Found discussion on StackExchange, which references A fistful of relays project:
+
+http://electronics.stackexchange.com/questions/152762/why-do-electromechanical-relay-computers-tend-to-use-higher-voltages
+
 == 2015-05-24 Relay Calculating Engine ==
 
 Relay Calculating Engine is a machine that calculates square roots.
