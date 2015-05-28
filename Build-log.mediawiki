@@ -1,3 +1,12 @@
+== 2015-05-27 Finished registers module ==
+
+The registers module is finished.
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Photos/Two%20modules.jpg]]
+
+It contains 8 of 8 bit registers. One of them is instructions counter and another one - link register.
+Four of registers may be used for memory access.
+
 == 2015-05-24 Relay discussion on StackExchange ==
 
 Found discussion on StackExchange, which references A fistful of relays project:
