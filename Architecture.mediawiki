@@ -348,6 +348,7 @@ Semantics of the operations:
 Simplified mnemonics:
 
 * CMP Op1, Op2 - SUB F, Op1, Op2
+* TST Op1, Op2 - AND F, Op1, Op2
 
 === Unary ALU operations ===
 
