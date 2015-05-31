@@ -7,6 +7,8 @@ The registers module is finished.
 It contains 8 of 8 bit registers. One of them is instructions counter and another one - link register.
 Four of registers may be used for memory access.
 
+http://habrahabr.ru/post/258337/
+
 == 2015-05-24 Relay discussion on StackExchange ==
 
 Found discussion on StackExchange, which references A fistful of relays project:
