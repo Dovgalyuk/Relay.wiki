@@ -1,3 +1,15 @@
+== 2015-06-12 Meanwhile in Russia ==
+
+radiolok published his work in progress materials on relay computer: https://github.com/radiolok/RelayComputer2
+
+Description of ALU: http://tqfp.org/radiolok/releynaya-evm-versiya-2-releynaya-logika-alu.html
+
+Some photos 
+https://rln.nnov.ru/index.php?ind=gallery&op=section_view&idev=14
+
+Previously he built simpler version of a relay-based computer, described in book "NOWOCZESNE ZABAWKI" by JANUSZ WOJCIECHOWSKI: 
+https://rln.nnov.ru/index.php?ind=reviews&op=entry_view&iden=126
+
 == 2015-05-27 Finished registers module ==
 
 The registers module is finished.
