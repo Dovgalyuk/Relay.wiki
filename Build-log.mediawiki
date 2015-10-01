@@ -1,3 +1,13 @@
+== 2015-10-01 Started CPU clock ==
+
+Soldered clock generator.
+
+[[http://img.youtube.com/vi/gtkKMYmQvT4/0.jpg]]
+
+http://www.youtube.com/watch?v=gtkKMYmQvT4
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/clock.png]]
+
 == 2015-09-29 Control module ==
 
 Started soldering of control block.
