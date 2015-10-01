@@ -81,3 +81,7 @@ Relays required for registers:
 Registers board:
 
 [[https://github.com/Dovgaluk/Relay/blob/master/Schemes/Registers%20board.png]]
+
+== Control board ==
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Control%20board.png]]
