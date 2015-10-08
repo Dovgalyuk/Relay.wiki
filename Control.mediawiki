@@ -1,3 +1,9 @@
 == Clock generator ==
 
 [[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/clock.png]]
+
+== Sequencer ==
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Sequencer.png]]
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Sequencer%20copy.png]]
