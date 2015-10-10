@@ -7,3 +7,21 @@
 [[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Sequencer.png]]
 
 [[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Sequencer%20copy.png]]
+
+== Instruction storage and decoding ==
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Instruction.png]]
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Instr%20Fetch.png]]
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Instr%20ALU.png]]
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Instr%20Call%20Jmp%20Movi.png]]
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Instr%20Load%20Store.png]]
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Instr%20Mov%20Halt.png]]
+
+== PC incrementer ==
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Incrementer.png]]
