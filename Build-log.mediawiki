@@ -1,3 +1,9 @@
+== 2015-10-15 Sequence generator ==
+
+[[http://img.youtube.com/vi/uoBxHk3x_44/0.jpg]]
+
+http://www.youtube.com/watch?v=uoBxHk3x_44
+
 == 2015-10-01 Started CPU clock ==
 
 Soldered clock generator.
