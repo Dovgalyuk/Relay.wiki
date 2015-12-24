@@ -48,11 +48,11 @@
 |-
 | Instruction width, bits || 16(*) || 8-24 || . || 8-24 || . || . || . || 6 || 32 || 8/16 || 18 || 16 || 10
 |-
-| Total || 21(*)|| 19 || 15 || 23 || 9 || 34 || 16 || 3 || 31 || 15 || 13 || ?? ||.
+| Total || 21(*)|| 19 || 15 || 23 || 9 || 34 || 16 || 3 || 31 || 15 || 13 || ?? ||16
 |-
 ! !!colspan=13|Memory
 |-
-| Address bus width || 8 program + 8 data (*) || 16 program/data || 16 program/data || 16 program/data || - || 16 program/data || 4 data (12 bytes of memory on capacitors) + 4 program (16 bytes on dip switches) || 3 program + 2 data || 8 program + 8 data || 8 program + 8 data || 11 program || 12 program, 9 data, 8 IO ||.
+| Address bus width || 8 program + 8 data (*) || 16 program/data || 16 program/data || 16 program/data || - || 16 program/data || 4 data (12 bytes of memory on capacitors) + 4 program (16 bytes on dip switches) || 3 program + 2 data || 8 program + 8 data || 8 program + 8 data || 11 program || 12 program, 9 data, 8 IO ||10 program/data
 |-
 | Installed memory || . || . || . || . || . || . || . || . || . ||. ||. || . || 496 bytes ROM, 512 bytes RAM
 |-
