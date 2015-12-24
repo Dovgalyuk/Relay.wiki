@@ -1,4 +1,6 @@
-== 2015-12-24 MERCIA replay computer ==
+== 2015-12-24 MERCIA relay computer ==
+
+Recently I found another relay computer project - MERCIA.
 
 MERCIA means Mijn Eenvoudige Relais Computer In Aanbouw, or My Simple Relay Computer Under Construction. 
 
