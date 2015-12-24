@@ -1,3 +1,9 @@
+== 2015-12-24 MERCIA replay computer ==
+
+MERCIA means Mijn Eenvoudige Relais Computer In Aanbouw, or My Simple Relay Computer Under Construction. 
+
+http://www.relaiscomputer.nl/
+
 == 2015-10-15 Sequence generator ==
 
 Sequencer generates 10 signals for different phases of instruction decoding and execution.
