@@ -28,25 +28,25 @@
 |-
 |Memory unit         ||??|| 37||20||44||. ||. ||. ||. ||. ||. ||. ||.||.
 |-
-|Total               ||??||415||281||418||80||. ||152 || 55 || 83 || ~300 || 1500 ||.||.
+|Total               ||??||415||281||418||80||. ||152 || 55 || 83 || ~300 || 1500 ||.||1950
 |-
 ! !!colspan=13|Registers
 |-
-|Data storage||7 8-bit (*)||8 8-bit||3 8-bit||8 8-bit||12 2-bit||3 8-bit ||5 8-bit ||. ||. || 3 8-bit ||. || 8 8-bit ||.
+|Data storage||7 8-bit (*)||8 8-bit||3 8-bit||8 8-bit||12 2-bit||3 8-bit ||5 8-bit ||. ||. || 3 8-bit ||. || 8 8-bit || 5 10-bit
 |-
-|ALU input/output||8 8-bit (*)||4 8-bit||3 8-bit||4 8-bit||6 2-bit||3 8-bit ||. ||. ||. || 2 8-bit ||. || 8 8-bit ||.
+|ALU input/output||8 8-bit (*)||4 8-bit||3 8-bit||4 8-bit||6 2-bit||3 8-bit ||. ||. ||. || 2 8-bit ||. || 8 8-bit || 3 10-bit
 |-
-|Memory pointer||3 8-bit (*)||1 16-bit||-||1 16-bit|| - ||2 12-bit ||. ||. ||. ||. ||. || 8 8-bit ||.
+|Memory pointer||3 8-bit (*)||1 16-bit||-||1 16-bit|| - ||2 12-bit ||. ||. ||. ||. ||. || 8 8-bit || 1 10-bit
 |-
-|Other registers||8-bit PC ||1 16-bit||. ||1 16-bit||11 2-bit||1 12-bit ||. ||3-bit PC || 8-bit PC, 1-bit carry, 4-bit output ||. ||. || 12-bit PC ||.
+|Other registers||8-bit PC ||1 16-bit||. ||1 16-bit||11 2-bit||1 12-bit ||. ||3-bit PC || 8-bit PC, 1-bit carry, 4-bit output ||. ||. || 12-bit PC || 10-bit PC, return, jump
 |-
-|Total ||8 8-bit (*)||8 8-bit||3 8-bit||8 8-bit||15 2-bit||3 8-bit, 3 12-bit || 5 8-bit ||. || 3 || 3 8-bit || 16 11-bit || 8 8-bit, 12-bit PC, 8-bit shadow ALU output ||.
+|Total ||8 8-bit (*)||8 8-bit||3 8-bit||8 8-bit||15 2-bit||3 8-bit, 3 12-bit || 5 8-bit ||. || 3 || 3 8-bit || 16 11-bit || 8 8-bit, 12-bit PC, 8-bit shadow ALU output || 8 10-bit
 |-
-|Shadow registers||1 8-bit||1 16-bit||1 16-bit||1 16-bit||2 2-bit||. ||. ||. ||. ||. ||. || 1 8-bit ALU output ||.
+|Shadow registers||1 8-bit||1 16-bit||1 16-bit||1 16-bit||2 2-bit||. ||. ||. ||. ||. ||. || 1 8-bit ALU output || 1 10-bit
 |-
 ! !!colspan=13|Instructions
 |-
-| Instruction width, bits || 16(*) || 8-24 || . || 8-24 || . || . || . || 6 || 32 || 8/16 || 18 || 16 ||.
+| Instruction width, bits || 16(*) || 8-24 || . || 8-24 || . || . || . || 6 || 32 || 8/16 || 18 || 16 || 10
 |-
 | Total || 21(*)|| 19 || 15 || 23 || 9 || 34 || 16 || 3 || 31 || 15 || 13 || ?? ||.
 |-
@@ -54,7 +54,7 @@
 |-
 | Address bus width || 8 program + 8 data (*) || 16 program/data || 16 program/data || 16 program/data || - || 16 program/data || 4 data (12 bytes of memory on capacitors) + 4 program (16 bytes on dip switches) || 3 program + 2 data || 8 program + 8 data || 8 program + 8 data || 11 program || 12 program, 9 data, 8 IO ||.
 |-
-| Installed memory || . || . || . || . || . || . || . || . || . ||. ||. || . ||.
+| Installed memory || . || . || . || . || . || . || . || . || . ||. ||. || . || 496 bytes ROM, 512 bytes RAM
 |-
 ! !!colspan=13|Peripheral devices
 |-
