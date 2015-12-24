@@ -8,7 +8,7 @@ In this computer registers and instruction have 10-bit width. ALU also functions
 
 Author has already implemented ROM and RAM blocks:
 
-http://www.relaiscomputer.nl/images/HomePic.jpg
+[[http://www.relaiscomputer.nl/images/HomePic.jpg]]
 
 http://www.relaiscomputer.nl/
 
