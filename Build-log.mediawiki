@@ -6,6 +6,10 @@ MERCIA means Mijn Eenvoudige Relais Computer In Aanbouw, or My Simple Relay Comp
 
 In this computer registers and instruction have 10-bit width. ALU also functions as incrementor for the program counter and is also used to do the addition for relative addressing. It is also implements fast multiplication and division with assistance of ROM subroutines.
 
+Author has already implemented ROM and RAM blocks:
+
+http://www.relaiscomputer.nl/images/HomePic.jpg
+
 http://www.relaiscomputer.nl/
 
 == 2015-10-15 Sequence generator ==
