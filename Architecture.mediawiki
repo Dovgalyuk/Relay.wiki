@@ -408,3 +408,7 @@ Semantics of the operations:
         S = Res >> 7
     if (r)
         Gd = Res
+
+== Instruction timings ==
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Instr%20timings.png]]
