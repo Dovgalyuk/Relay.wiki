@@ -1,3 +1,8 @@
+== 2016-02-12 Soldering control block ==
+
+Found several issues in schematics:
+* There is no available contacts for making 1-tick PC selection for update (tick 5). Therefore I will use tick 4 and 5 for selecting PC to address bus for proceeding to the next instruction
+
 == 2015-12-24 MERCIA relay computer ==
 
 Recently I found another relay computer project - MERCIA.
