@@ -74,30 +74,30 @@ All interconnections are made with 25-wire cables and D-sub connector.
 
 === Control - Registers 2 ===
 
-* 1 - En:D1:A
-* 2 - En:D1:B
-* 3 - En:D1:C
-* 4 - En:D1:D
-* 5 - En:D1:M
-* 6 - En:D1:S
-* 7 - En:D1:L
-* 8 - En:D1:PC
-* 9 - En:D2:A
-* 10 - En:D2:B
-* 11 - En:D2:C
-* 12 - En:D2:D
-* 13 - En:D2:M
-* 14 - En:D2:S
-* 15 - En:D2:L
-* 16 - En:D2:PC
+* 1 - Sel:D1:A
+* 2 - Sel:D1:B
+* 3 - Sel:D1:C
+* 4 - Sel:D1:D
+* 5 - Sel:D1:M
+* 6 - Sel:D1:S
+* 7 - Sel:D1:L
+* 8 - Sel:D1:PC
+* 9 - Sel:D2:A
+* 10 - Sel:D2:B
+* 11 - Sel:D2:C
+* 12 - Sel:D2:D
+* 13 - Sel:D2:M
+* 14 - Sel:D2:S
+* 15 - Sel:D2:L
+* 16 - Sel:D2:PC
 * 17 - NC
 * 18 - NC
 * 19 - NC
 * 20 - NC
-* 21 - En:A:M
-* 22 - En:A:S
-* 23 - En:A:L
-* 24 - En:A:PC
+* 21 - Sel:A:M
+* 22 - Sel:A:S
+* 23 - Sel:A:L
+* 24 - Sel:A:PC
 * 25 - GND
 
 === Control - Registers 3 ===
