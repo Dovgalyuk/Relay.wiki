@@ -248,7 +248,7 @@ Format:
 
 Instruction code:
 
-    00011ddd -----sss
+    00011ddd -sss----
 
 * d - code of Gd register
 * s - code of Gs register
