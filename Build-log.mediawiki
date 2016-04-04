@@ -1,3 +1,8 @@
+== 2016-04-04 Finished HALT instruction implementation ==
+
+HALT stops clock generator and resets all clock relays.
+Start button has to be pressed to continue program execution.
+
 == 2016-03-30 Implemented two classes of instructions ==
 
 I've already wired processing of "MOV R, R" and "MOV Cond, R, Imm" instructions.
