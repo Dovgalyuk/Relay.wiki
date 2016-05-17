@@ -113,3 +113,16 @@ All interconnections are made with 25-wire cables and D-sub connector.
 * 9-24 - NC
 * 25 - GND
 
+=== Control - ALU ===
+
+* 1 - 
+* 2 - 
+* 3 - 
+* 4 - 
+* 5 - 
+* 6 - 
+* 7 - 
+* 8 - 
+* 9-24 - NC
+* 25 - GND
+
