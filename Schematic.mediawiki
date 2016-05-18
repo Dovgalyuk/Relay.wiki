@@ -115,14 +115,20 @@ All interconnections are made with 25-wire cables and D-sub connector.
 
 === Control - ALU ===
 
-* 1 - 
-* 2 - 
-* 3 - 
-* 4 - 
-* 5 - 
-* 6 - 
-* 7 - 
-* 8 - 
-* 9-24 - NC
+* 1 - OPB2
+* 2 - OPB1
+* 3 - OPB0
+* 4 - OPU1
+* 5 - OPU0
+* 6 - Z
+* 7 - S
+* 8 - CY
+* 9 - LD_DST
+* 10 - LD_RES
+* 11 - SEL_RES
+* 12 - SEL_ALU
+* 13 - SEL_ALU_D1
+* 14 - SEL_ALU_D2
+* 15-24 - NC
 * 25 - GND
 
