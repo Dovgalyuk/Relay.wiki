@@ -115,11 +115,11 @@ All interconnections are made with 25-wire cables and D-sub connector.
 
 === Control - ALU ===
 
-* 1 - OPB2
-* 2 - OPB1
-* 3 - OPB0
-* 4 - OPU1
-* 5 - OPU0
+* 1 - INSTR13 - OPB2
+* 2 - INSTR12 - OPB1
+* 3 - INSTR11 - OPB0
+* 4 - INSTR2 - OPU1
+* 5 - INSTR1 - OPU0
 * 6 - Z
 * 7 - S
 * 8 - CY
