@@ -35,3 +35,5 @@ Der Relaisrechner: http://www.schlaefendorf.de/relaisrechner/dokumentation/index
 Zusie: http://www.nablaman.com/relay
 
 MERCIA: http://www.relaiscomputer.nl/
+
+Relay computer: http://relaycomputer.blogspot.ru
