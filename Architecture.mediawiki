@@ -1,6 +1,6 @@
 == Architecture ==
 
-Computer has Harvard architecture. Program is stored in memory with 16-bit data bus. Data is stored in memory with 8-bit data bus. Both data buses are multiplexed. Therefore CPU can read lower bytes of program memory words.
+Program is stored in memory with 16-bit data bus. Data is stored in memory with 8-bit data bus. Both data buses are multiplexed. Therefore CPU can read lower bytes of program memory words.
 
 CPU has the following registers:
 
