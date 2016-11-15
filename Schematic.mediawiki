@@ -132,3 +132,6 @@ All interconnections are made with 25-wire cables and D-sub connector.
 * 15-24 - NC
 * 25 - GND
 
+=== Control - Memory 1 ===
+
+=== Control - Memory 2 ===
