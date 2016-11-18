@@ -12,6 +12,8 @@
 
 == Links ==
 
+=== Computers ===
+
 Harry Porter's Relay Computer: http://web.cecs.pdx.edu/~harry/Relay/
 
 Relay Computer Two: http://www.electronixandmore.com/projects/relaycomputertwo/index.html
@@ -37,3 +39,7 @@ Zusie: http://www.nablaman.com/relay
 MERCIA: http://www.relaiscomputer.nl/
 
 Paul Laws's Relay computer: http://relaycomputer.blogspot.ru
+
+=== Other relay devices ===
+
+Relay Calculating Engine: http://simonwinder.com/projects/relay-calculating-engine/
