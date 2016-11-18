@@ -43,3 +43,5 @@ Paul Laws's Relay computer: http://relaycomputer.blogspot.ru
 === Other relay devices ===
 
 Relay Calculating Engine: http://simonwinder.com/projects/relay-calculating-engine/
+
+4-bit adder: http://www.electronixandmore.com/projects/relaycomputer/index.html
