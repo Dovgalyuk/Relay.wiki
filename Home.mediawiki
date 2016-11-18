@@ -36,9 +36,13 @@ Der Relaisrechner: http://www.schlaefendorf.de/relaisrechner/dokumentation/index
 
 Zusie: http://www.nablaman.com/relay
 
+=== Work in progress ===
+
 MERCIA: http://www.relaiscomputer.nl/
 
 Paul Laws's Relay computer: http://relaycomputer.blogspot.ru
+
+https://hackaday.io/project/10303-relay-computer
 
 === Other relay devices ===
 
