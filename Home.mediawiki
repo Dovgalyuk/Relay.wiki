@@ -46,6 +46,8 @@ https://hackaday.io/project/10303-relay-computer
 
 RISC Relay CPU: https://hackaday.io/project/11012-risc-relay-cpu
 
+Clicks - 16 bit Relay Computer: http://clicksrelaycpu.blogspot.ru/
+
 === Other relay devices ===
 
 Relay Calculating Engine: http://simonwinder.com/projects/relay-calculating-engine/
