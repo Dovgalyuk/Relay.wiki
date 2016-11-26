@@ -1,8 +1,10 @@
 == Fibonacci sequence ==
 
-  MOVI A, 1
+ ; A, B, or C contain successive elements of the sequence
+  ORG 0
+  MOVI A, 1    ; 00: 0000 0000 0000 0001 (0001h)
  Label:
-  ADD C, B, A
-  MOV A, B
-  MOV B, C
-  JMP Label
+  ADD C, B, A  ; 01: 0100 1010 0001 1000 (4B18h)
+  MOV A, B     ; 02: 0001 1000 0001 0000 (1810h)
+  MOV B, C     ; 03: 0001 1001 0010 0000 (1920h)
+  JMP Label    ; 04: 1000 0111 0000 0001 (8701h)
