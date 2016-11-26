@@ -1,0 +1,8 @@
+== Fibonacci sequence ==
+
+  MOVI A, 1
+ Label:
+  ADD C, B, A
+  MOV A, B
+  MOV B, C
+  JMP Label
