@@ -85,3 +85,7 @@ Registers board:
 == Control board ==
 
 [[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Control%20board.png]]
+
+== Memory board ==
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Schemes/Memory%20board.png]]
