@@ -163,7 +163,6 @@ All interconnections are made with 25-wire cables and D-sub connector.
 * 25 - GND
 
 === Control - Memory 2 ===
-TODO: split RD MEM8 and RD MEM16 (ROM)
 
 * 1 - SEL_MEMA
 * 2 - RD_MEM
