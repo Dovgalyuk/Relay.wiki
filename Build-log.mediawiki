@@ -1,3 +1,10 @@
+== 2016-12-09 Got the plates for the control module ==
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Photos/Control%20plates.jpg]]
+
+My attempts in creating plates for control module were not successful.
+Therefore I ordered them in company that creates brass plates mechanically.
+
 == 2016-11-14 Yet another relay computer build log ==
 
 http://relaycomputer.blogspot.ru/
