@@ -1,4 +1,4 @@
-== 2016-12-09 Put all three together ==
+== 2016-12-27 Put all three together ==
 
 I recently finished the third module of the computer.
 Now it can iterate one instruction infinitely, because there is no ROM yet.
