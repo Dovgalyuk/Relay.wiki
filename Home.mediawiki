@@ -50,6 +50,8 @@ Clicks - 16 bit Relay Computer: http://clicksrelaycpu.blogspot.ru/
 
 http://www.neodem.com/traceblog/index.php/category/relay-computer/
 
+https://github.com/radiolok/RelayComputer2
+
 === Other relay devices ===
 
 Relay Calculating Engine: http://simonwinder.com/projects/relay-calculating-engine/
