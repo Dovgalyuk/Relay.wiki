@@ -52,6 +52,8 @@ http://www.neodem.com/traceblog/index.php/category/relay-computer/
 
 https://github.com/radiolok/RelayComputer2
 
+https://www.youtube.com/channel/UC5-_rpS40owFzVVuxDF70Tw
+
 === Other relay devices ===
 
 Relay Calculating Engine: http://simonwinder.com/projects/relay-calculating-engine/
