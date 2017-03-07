@@ -306,7 +306,7 @@ Semantics of the operations:
         if (i == 0)
             Op2 = Reg[yyy]
         else
-            Op2 = Yyyy
+            Op2 = yyy
     ADC (code 000):
         Res = (Gs1 + Op2 + CY) & 0xff
         CY = (Gs1 + Op2 + CY) >> 8
