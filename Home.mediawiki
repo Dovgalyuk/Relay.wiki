@@ -12,6 +12,8 @@
 
 == Links ==
 
+List of the relay computers on hackaday: https://hackaday.io/project/11798-relay-based-projects
+
 === Computers ===
 
 Harry Porter's Relay Computer: http://web.cecs.pdx.edu/~harry/Relay/
