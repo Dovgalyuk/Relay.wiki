@@ -1,3 +1,11 @@
+== 2017-06-01 New memory PCBs are working ==
+
+[[https://github.com/Dovgalyuk/Relay/blob/master/Photos/Memory%20boards%20new.jpg]]
+
+New PCBs have places for diodes that block the backfeed current.
+I've soldered two addresses of new ROM and tested the computer with it.
+Reading the program now is ok, but I've found a bug in writeback to PC register by ALU.
+
 == 2017-03-19 Found a bug in ROM PCBs ==
 
 I tried to program my 8-word ROM.
