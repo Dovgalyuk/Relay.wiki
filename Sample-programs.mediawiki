@@ -2,7 +2,7 @@
 
  ; A, B, or C contain successive elements of the sequence
   ORG 0
-  MOVI A, 1    ; 00: 0000 0000 0000 0001 (0001h)
+  MOVI B, 1    ; 00: 0000 0001 0000 0001 (0101h)
  Label:
   ADD C, B, A  ; 01: 0100 1010 0001 1000 (4B18h)
   MOV A, B     ; 02: 0001 1000 0001 0000 (1810h)
