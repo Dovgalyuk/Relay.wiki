@@ -9,9 +9,11 @@
   MOV B, C     ; 03: 0001 1001 0010 0000 (1920h)
   JMP Label    ; 04: 1000 0111 0000 0001 (8701h)
 
-== Multiplication subroutine ==
+== Multiplication subroutines ==
 
 TODO
+
+=== 8x8 -> 16 ===
 
  ; C, D - operands, pair AB - result
   MOVI C, op1
@@ -26,6 +28,22 @@ TODO
   ADC B, B, M
   ADD D, D, D
   ADC M, M, M
+ Next:
+  OR C, C, C
+  JMP NZ,Loop
+  HALT
+
+=== 8x8 -> 8 ===
+
+ ; C, D - operands, A - result
+  MOVI C, op1
+  MOVI D, op2
+  MOVI A, 0
+ Loop:
+  SHR C, C
+  JMP NC, Next
+  ADD A, A, D
+  ADD D, D, D
  Next:
   OR C, C, C
   JMP NZ,Loop
