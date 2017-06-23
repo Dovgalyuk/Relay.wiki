@@ -12,3 +12,21 @@
 == Multiplication subroutine ==
 
 TODO
+
+ ; C, D - operands, pair AB - result
+  MOVI C, op1
+  MOVI D, op2
+  MOVI A, 0
+  MOVI B, 0
+  MOVI M, 0
+ Loop:
+  SHR C, C
+  JMP NC, Next
+  ADD A, A, D
+  ADC B, B, M
+  ADD D, D, D
+  ADC M, M, M
+ Next:
+  OR C, C, C
+  JMP NZ,Loop
+  HALT
