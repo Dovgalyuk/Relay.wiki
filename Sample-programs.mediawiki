@@ -66,9 +66,11 @@ TODO
   SUB F, A, E
   ADC C, C, 0
   XOR C, C, 1
-  JMP NZ, NEXT
+  JMP Z, NEXT
   SUB A, A, E
  NEXT:
   SUB B, B, 1
   JMP NZ, LOOP
+  SHR C, C
+  ADC D, D, D
   HALT
