@@ -48,3 +48,27 @@ TODO
   OR C, C, C
   JMP NZ,Loop
   HALT
+
+== Division subroutines ==
+
+=== 8/8 -> 8 ===
+
+ ; D, E - operands, D - result, A - remainder
+  MOVI D, op1
+  MOVI E, op2
+  MOVI A, 0
+  MOVI C, 0
+  MOVI B, 8
+ LOOP:
+  SHR C, C
+  ADC D, D, D
+  ADC A, A, A
+  SUB F, A, E
+  ADC C, C, 0
+  XOR C, C, 1
+  JMP NZ, NEXT
+  SUB A, A, E
+ NEXT:
+  SUB B, B, 1
+  JMP NZ, LOOP
+  HALT
