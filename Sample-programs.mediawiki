@@ -9,6 +9,10 @@
   MOV B, C     ; 03: 0001 1001 0010 0000 (1920h)
   JMP Label    ; 04: 1000 0111 0000 0001 (8701h)
 
+== Euclid's algorithm ==
+
+TODO
+
 == Multiplication subroutines ==
 
 TODO
