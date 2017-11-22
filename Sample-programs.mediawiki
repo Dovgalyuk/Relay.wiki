@@ -11,7 +11,14 @@
 
 == Euclid's algorithm ==
 
-TODO
+  ; A, B - operands, A - result
+  MOVI A, op1
+  MOVI B, op2
+ LOOP:
+  OR F, A, A
+  JMP Z, END
+  OR F, B, B
+  JMP Z, END
 
 == Multiplication subroutines ==
 
