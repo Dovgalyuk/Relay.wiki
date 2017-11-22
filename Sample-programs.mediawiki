@@ -19,6 +19,15 @@
   JMP Z, END
   OR F, B, B
   JMP Z, END
+  SUB F, A, B
+  JMP C, L1
+  SUB A, A, B
+  JMP LOOP
+ L1:
+  SUB B, B, A
+  JMP LOOP
+ END:
+  ADD A, A, B
 
 == Multiplication subroutines ==
 
