@@ -12,22 +12,24 @@
 == Euclid's algorithm ==
 
   ; A, B - operands, A - result
-  MOVI A, op1
-  MOVI B, op2
+  ORG 0
+  MOVI A, op1 ; 00: 10000000 iiiiiiii
+  MOVI B, op2 ; 01: 10000001 iiiiiiii
  LOOP:
-  OR F, A, A
-  JMP Z, END
-  OR F, B, B
-  JMP Z, END
-  SUB F, A, B
-  JMP C, L1
-  SUB A, A, B
-  JMP LOOP
+  OR F, A, A  ; 02:
+  JMP Z, END  ; 03: 10010111 00001100
+  OR F, B, B  ; 04:
+  JMP Z, END  ; 05: 10010111 00001100
+  SUB F, A, B ; 06:
+  JMP C, L1   ; 07: 10110111 00001010
+  SUB A, A, B ; 08:
+  JMP LOOP    ; 09: 10000111 00000010
  L1:
-  SUB B, B, A
-  JMP LOOP
+  SUB B, B, A ; 0A:
+  JMP LOOP    ; 0B: 10000111 00000010
  END:
-  ADD A, A, B
+  ADD A, A, B ; 0C:
+  HALT        ; 0D: 00010000 00000000
 
 == Multiplication subroutines ==
 
