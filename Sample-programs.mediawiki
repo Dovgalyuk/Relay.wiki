@@ -60,18 +60,18 @@ TODO
 === 8x8 -> 8 ===
 
  ; C, D - operands, A - result
-  MOVI C, op1
-  MOVI D, op2
-  MOVI A, 0
+  MOVI C, op1  ; 00: 10000010 iiiiiiii
+  MOVI D, op2  ; 01: 10000011 iiiiiiii
+  MOVI A, 0    ; 02: 10000000 00000000
  Loop:
-  SHR C, C
-  JMP NC, Next
-  ADD A, A, D
+  SHR C, C     ; 03: 01111010 -0101100
+  JMP NC, Next ; 04: 11000111 00000110
+  ADD A, A, D  ; 05: 01001000 00001011
  Next:
-  ADD D, D, D
-  OR C, C, C
-  JMP NZ,Loop
-  HALT
+  ADD D, D, D  ; 06: 01001011 00111011
+  OR F, C, C   ; 07: 01101000 00100010
+  JMP NZ,Loop  ; 08: 11100111 00000011
+  HALT         ; 09: 00010000 00000000
 
 == Division subroutines ==
 
