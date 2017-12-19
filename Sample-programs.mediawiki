@@ -80,23 +80,23 @@ TODO
 === 8/8 -> 8 ===
 
  ; D, E - operands, D - result, A - remainder
-  MOVI D, op1
-  MOVI E, op2
-  MOVI A, 0
-  MOVI C, 0
-  MOVI B, 8
+  MOVI D, op1  ; 00:
+  MOVI E, op2  ; 01:
+  MOVI A, 0    ; 02:
+  MOVI C, 0    ; 03:
+  MOVI B, 8    ; 04:
  LOOP:
-  SHR C, C
-  ADC D, D, D
-  ADC A, A, A
-  SUB F, A, E
-  ADC C, C, 0
-  XOR C, C, 1
-  JMP Z, NEXT
-  SUB A, A, E
+  SHR C, C     ; 05:
+  ADC D, D, D  ; 06:
+  ADC A, A, A  ; 07:
+  SUB F, A, E  ; 08:
+  ADC C, C, 0  ; 09:
+  XOR C, C, 1  ; 0a:
+  JMP Z, NEXT  ; 0b:
+  SUB A, A, E  ; 0c:
  NEXT:
-  SUB B, B, 1
-  JMP NZ, LOOP
-  SHR C, C
-  ADC D, D, D
-  HALT
+  SUB B, B, 1  ; 0d:
+  JMP NZ, LOOP ; 0e:
+  SHR C, C     ; 0f:
+  ADC D, D, D  ; 10:
+  HALT         ; 11:
