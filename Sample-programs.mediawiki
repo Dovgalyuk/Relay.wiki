@@ -75,6 +75,8 @@ TODO
   JMP NZ,Loop  ; 08: 11100111 00000011
   HALT         ; 09: 00010000 00000000
 
+https://www.youtube.com/watch?v=hHF_ab6-ruQ
+
 == Division subroutines ==
 
 === 8/8 -> 8 ===
