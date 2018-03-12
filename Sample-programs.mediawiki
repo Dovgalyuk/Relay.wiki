@@ -102,3 +102,25 @@ https://www.youtube.com/watch?v=hHF_ab6-ruQ
   SHR C, C     ; 0f:
   ADC D, D, D  ; 10:
   HALT         ; 11:
+
+== Games ==
+
+=== Guess the number ===
+
+Program tries to guess the number (1..100) by showing the guesses in A register and halting.
+User must set 'guess' field to non-zero if A is greater than the number and press Start button to continue.
+
+  MOVI B, 1     ; 00:
+  MOVI C, 101   ; 01:
+ LOOP:
+  ADD A, B, C   ; 02:
+  SHR A, A      ; 03:
+  HALT          ; 04:
+  MOVI D, guess ; 05:
+  OR F, D, D    ; 06:
+  JNZ GREATER   ; 07:
+  MOV B, A      ; 08:
+  JMP LOOP      ; 09:
+ GREATER:
+  MOV C, A      ; 0a:
+  JMP LOOP      ; 0b:
