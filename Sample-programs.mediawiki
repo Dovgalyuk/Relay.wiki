@@ -110,17 +110,17 @@ https://www.youtube.com/watch?v=hHF_ab6-ruQ
 Program tries to guess the number (1..100) by showing the guesses in A register and halting.
 User must set 'guess' field to non-zero if A is greater than the number and press Start button to continue.
 
-  MOVI B, 1     ; 00:
-  MOVI C, 101   ; 01:
+  MOVI B, 1       ; 00: 10000001 00000001
+  MOVI C, 101     ; 01: 10000010 01100101
  Loop:
-  ADD A, B, C   ; 02:
-  SHR A, A      ; 03:
-  HALT          ; 04:
-  MOVI D, guess ; 05:
-  OR F, D, D    ; 06:
-  JNZ Greater   ; 07:
-  MOV B, A      ; 08:
-  JMP Loop      ; 09:
+  ADD A, B, C     ; 02: 01001000 00011010
+  SHR A, A        ; 03: 01111000 00001100
+  HALT            ; 04: 00010000 00000000
+  MOVI D, guess   ; 05: 10000011 iiiiiiii
+  OR F, D, D      ; 06: 01bbb000 00110011
+  JMP NZ, Greater ; 07: 11100111 00001010
+  MOV B, A        ; 08: 00011001 00000000
+  JMP Loop        ; 09: 10000111 00000010
  Greater:
-  MOV C, A      ; 0a:
-  JMP Loop      ; 0b:
+  MOV C, A        ; 0a: 00011010 00000000
+  JMP Loop        ; 0b: 10000111 00000010
