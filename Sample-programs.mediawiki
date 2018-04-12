@@ -117,7 +117,7 @@ User must set 'guess' field to non-zero if A is greater than the number and pres
   SHR A, A        ; 03: 01111000 00001100
   HALT            ; 04: 00010000 00000000
   MOVI D, guess   ; 05: 10000011 iiiiiiii
-  OR F, D, D      ; 06: 01bbb000 00110011
+  OR F, D, D      ; 06: 01101000 00110011
   JMP NZ, Greater ; 07: 11100111 00001010
   MOV B, A        ; 08: 00011001 00000000
   JMP Loop        ; 09: 10000111 00000010
