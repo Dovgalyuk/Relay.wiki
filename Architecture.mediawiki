@@ -28,7 +28,7 @@ The computer has the following instructions' classes:
 * ALU operation
 * CALL
 * JUMP
-* MOV-Imm
+* MOVI
 
 All instructions have the same width of 16 bits.
 
@@ -205,14 +205,14 @@ Simplified mnemonic:
 
 * JMP Imm - JMP A, Imm
 
-=== MOV-Imm ===
+=== MOVI ===
 
 This instruction loads 8-bit immediate value into 8-bit register.
 There is a condition field which enables conditional execution of this instruction.
 
 Format:
 
-    MOV [Cond,] Gd, Imm8
+    MOVI [Cond,] Gd, Imm8
 
 Instruction code:
 
