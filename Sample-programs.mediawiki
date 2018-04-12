@@ -81,27 +81,27 @@ https://www.youtube.com/watch?v=hHF_ab6-ruQ
 
 === 8/8 -> 8 ===
 
- ; D, E - operands, D - result, A - remainder
-  MOVI D, op1  ; 00:
-  MOVI E, op2  ; 01:
-  MOVI A, 0    ; 02:
-  MOVI C, 0    ; 03:
-  MOVI B, 8    ; 04:
+ ; D, M - operands, D - result, A - remainder
+  MOVI D, op1  ; 00: 10000011 iiiiiiii
+  MOVI M, op2  ; 01: 10000100 iiiiiiii
+  MOVI A, 0    ; 02: 10000000 00000000
+  MOVI C, 0    ; 03: 10000010 00000000
+  MOVI B, 8    ; 04: 10000001 00001000
  LOOP:
-  SHR C, C     ; 05:
-  ADC D, D, D  ; 06:
-  ADC A, A, A  ; 07:
-  SUB F, A, E  ; 08:
-  ADC C, C, 0  ; 09:
-  XOR C, C, 1  ; 0a:
-  JMP Z, NEXT  ; 0b:
-  SUB A, A, E  ; 0c:
+  SHR C, C     ; 05: 01111010 00101100
+  ADC D, D, D  ; 06: 01000011 00111011
+  ADC A, A, A  ; 07: 01000000 00001000
+  SUB F, A, M  ; 08: 01011000 00000100
+  ADC C, C, 0  ; 09: 01000011 10111000
+  XOR C, C, 1  ; 0a: 01110011 10111001
+  JMP Z, NEXT  ; 0b: 10010111 00001101
+  SUB A, A, M  ; 0c: 01011000 00001100
  NEXT:
-  SUB B, B, 1  ; 0d:
-  JMP NZ, LOOP ; 0e:
-  SHR C, C     ; 0f:
-  ADC D, D, D  ; 10:
-  HALT         ; 11:
+  SUB B, B, 1  ; 0d: 01011001 10011001
+  JMP NZ, LOOP ; 0e: 11100111 00000101
+  SHR C, C     ; 0f: 01111010 00101100
+  ADC D, D, D  ; 10: 01000011 00111011
+  HALT         ; 11: 00010000 00000000
 
 == Games ==
 
