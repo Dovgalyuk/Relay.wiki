@@ -1,3 +1,12 @@
+== 2018-04-23 Fixed a bug in ALU sequencing ==
+
+I tried to execute a division subroutine and encountered couple of bugs:
+* The "flags only" version of the ALU instructions didn't work
+* There was a kind of backfeed in ALU
+
+I fixed the second one by shortening some of the synchronization signals and now modified division subroutine works.
+Now I need to fix the first bug and probably I'll need to add one more relay to the control block.
+
 == 2018-03-23 Obtained a dot matrix display module ==
 
 I've bought on ebay a dot matrix display which was previosly used in a bus.
