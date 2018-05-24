@@ -149,6 +149,21 @@ User must reset D to zero if A is less than the number and press Start button to
 
 === The subtraction game (20 game) ===
 
-There are 21 matches. Two players take 1..3 matches every turn.
+There are 20 matches. Two players take 1..3 matches every turn.
 The player who takes the last match loses.
 The computer is the second player.
+
+When the execution stops, the number of matches is in register A, and
+the player's move should be encoded in the lower 8 bits of instruction at address 02
+(which is field 'move').
+
+  MOVI A, 20   ; 00:
+ Loop:
+  HALT         ; 01:
+  MOVI B, move ; 02:
+  SUB A, A, B  ; 03:
+  SUB C, A, 1  ; 04:
+  AND C, C, 3  ; 05:
+  MOVI Z, C, 1 ; 06:
+  SUB A, A, C  ; 07:
+  JMP Loop     ; 08:
