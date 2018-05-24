@@ -155,7 +155,7 @@ The computer is the second player.
 
 When the execution stops, the number of matches is in register A, and
 the player's move should be encoded in the lower 8 bits of instruction at address 02
-(which is field 'move').
+(which is the field 'move').
 
   MOVI A, 20   ; 00: 10000000 00001100
  Loop:
