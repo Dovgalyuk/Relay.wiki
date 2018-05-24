@@ -151,4 +151,4 @@ User must reset D to zero if A is less than the number and press Start button to
 
 There are 21 matches. Two players take 1..3 matches every turn.
 The player who takes the last match loses.
-The computer is the second player.
+The computer is the first player.
