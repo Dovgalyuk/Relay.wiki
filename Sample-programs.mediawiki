@@ -157,6 +157,8 @@ When the execution stops, the number of matches is in register A, and
 the player's move should be encoded in the lower 8 bits of instruction at address 02
 (which is the field 'move').
 
+Program ends when A=0x00 or A=0xff. In the first case the winner is computer, in the second case - you are the winner.
+
   MOVI A, 21   ; 00: 10000000 00001101
  Loop:
   HALT         ; 01: 00010000 00000000
