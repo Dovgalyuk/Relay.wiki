@@ -176,7 +176,7 @@ the player's move should be encoded in the lower 8 bits of instruction at addres
 When the execution stops, player must take the 'matches' - reset 1 to 2 of B, C, D registers.
 Every register stores 1 'match' and the computer will subtract non-zero registers from A.
 
-  MOVI A, 21   ; 00: 10000000 00001101
+  MOVI A, 21   ; 00: 10000000 00010101
  Loop:
   MOVI B, 1    ; 01: 10000001 00000001
   MOVI C, 1    ; 02: 10000010 00000001
@@ -188,4 +188,7 @@ Every register stores 1 'match' and the computer will subtract non-zero register
   AND C, A, 3  ; 08: 01100010 10001011
   MOVI Z, C, 1 ; 09: 10010010 00000001
   SUB A, A, C  ; 0a: 01011000 00001010
-  JMP Loop     ; 0b: 10000111 00000001
+  JC Exit      ; 0b: 10110111 00001101
+  JNZ Loop     ; 0c: 11100111 00000001
+ Exit:
+  HALT         ; 0d: 00010000 00000000
