@@ -9,6 +9,15 @@
   MOV B, C     ; 03: 0001 1001 0010 0000 (1920h)
   JMP Label    ; 04: 1000 0111 0000 0001 (8701h)
 
+ int a = 0;
+ int b = 1;
+ while (1=1)
+ {
+  c = a + b;
+  a = b;
+  b = c;
+ }
+
 https://www.youtube.com/watch?v=P9jCTSYUaJ8
 
 == Euclid's algorithm ==
