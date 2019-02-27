@@ -46,6 +46,10 @@ https://www.youtube.com/watch?v=P9jCTSYUaJ8
  int b = op2;
  while (a != 0 && b != 0)
  {
+  if (a < b)
+   b -= a;
+  else
+   a -= b;
  }
  a += b;
 
