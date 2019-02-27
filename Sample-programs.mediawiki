@@ -79,15 +79,19 @@ TODO
   JMP NZ,Loop
   HALT
 
- int c = op1;
- long d = op2;
- long a = 0;
- while (c != 0)
+ long mul8x8to16 (int op1, int op2)
  {
-  if (c & 1)
-   a += d;
-  c = >>c;
-  d = <<d;
+  int c = op1;
+  long d = op2;
+  long a = 0;
+  while (c != 0)
+  {
+   if (c & 1)
+    a += d;
+   c = >>c;
+   d = <<d;
+  }
+  return d;
  }
 
 === 8x8 -> 8 ===
