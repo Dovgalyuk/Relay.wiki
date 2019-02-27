@@ -79,6 +79,17 @@ TODO
   JMP NZ,Loop
   HALT
 
+ int c = op1;
+ long d = op2;
+ long a = 0;
+ while (c != 0)
+ {
+  if (c & 1)
+   a += d;
+  c = >>c;
+  d = <<d;
+ }
+
 === 8x8 -> 8 ===
 
  ; C, D - operands, A - result
