@@ -94,6 +94,20 @@ TODO
   return a;
  }
 
+ long mul8x8to16 (int op1, int op2)
+ {
+  int c = op1;
+  long d = op2;
+  long a = 0;
+  while (c != 0)
+  {
+   if (0 >> c)
+    a += d;
+   d << 0;
+  }
+  return a;
+ }
+
 === 8x8 -> 8 ===
 
  ; C, D - operands, A - result
@@ -137,6 +151,65 @@ https://www.youtube.com/watch?v=hHF_ab6-ruQ
   SHR C, C     ; 0f: 01111010 00101100
   ADC D, D, D  ; 10: 01000011 00111011
   HALT         ; 11: 00010000 00000000
+
+ long div8x8 (int op1, int op2)
+ {
+  int d = op1;
+  int m = op2;
+  int a = 0;
+  int b = 8;
+  int c = 0;
+  do
+  {
+    a << d << (0 >> c);
+    if (a > m)
+    {
+      a -= m;
+      c += 1;
+    }
+  }
+  while (--b);
+  d << (0 >> c);
+  return d;
+ }
+
+ long div8x8 (int op1, int op2)
+ {
+  int d = op1;
+  int m = op2;
+  int a = 0;
+  int b = 8;
+  do
+  {
+    a << d << 0;
+    if (a > m)
+    {
+      a -= m;
+      d += 1;
+    }
+  }
+  while (--b);
+  return d;
+ }
+
+ ; D, M - operands, D - result, A - remainder
+  MOVI D, op1  ; 00: 10000011 iiiiiiii
+  MOVI M, op2  ; 01: 10000100 iiiiiiii
+  MOVI A, 0    ; 02: 10000000 00000000
+  MOVI B, 8    ; 04: 10000001 00001000
+ Loop:
+  ADD D, D, D  ; 05:
+  ADC A, A, A  ; 06: 01000000 00001000
+  SUB F, A, M  ; 07: 01011000 00000100
+  JMP C, Next  ; 08:
+  SUB A, A, M  ; 09: 01011000 00001100
+  ADD D, D, 1  ; 0a:
+ Next:
+  SUB B, B, 1  ; 0b: 01011001 10011001
+  JMP NZ, Loop ; 0c:
+  SHR C, C     ; 0d: 01111010 00101100
+  ADC D, D, D  ; 0e: 01000011 00111011
+  HALT         ; 0f: 00010000 00000000
 
 == Games ==
 
