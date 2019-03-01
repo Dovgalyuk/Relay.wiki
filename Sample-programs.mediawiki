@@ -93,6 +93,44 @@ Using 22/7 fraction to calculate digits of Pi.
   ADD A, A, D  ; 10:
   JMP Main     ; 11:
 
+For 355/113 fraction:
+
+  # var a
+  MOVI A, 1
+  MOVI B, 99
+  # var b
+  MOVI M, 113
+ Main:
+ Div:
+  MOVI D, 0
+  MOVI C, 16
+ Loop:
+  ADD B, B, B
+  ADC A, A, A
+  ADC D, D, D
+  SUB F, D, M
+  JMP C, Next
+  SUB D, D, M
+  ADD B, B, 1
+ Next:
+  SUB C, C, 1
+  JMP NZ, Loop
+  # Display next digit in S
+  MOV S, B
+  # rem * 2 still less than 256
+  ADD D, D, D
+  MOVI A, 0
+  # rem * 4
+  ADD B, D, D
+  ADC A, A, A
+  # rem * 8
+  ADD B, B, B
+  ADC A, A, A
+  # rem * 10
+  ADD B, B, D
+  ADC A, A, 0
+  JMP Main
+
 == Multiplication subroutines ==
 
 TODO
