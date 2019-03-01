@@ -116,7 +116,7 @@ For 355/113 fraction:
   SUB C, C, 1  ; 0c: 01011010 10101001
   JMP NZ, Loop ; 0d: 11100111 00000101
   ; Display next digit in S
-  MOV S, B     ; 0e:
+  MOV S, B     ; 0e: 00011101 00010000
   ; rem * 2 still less than 256
   ADD D, D, D  ; 0f: 01001011 00111011
   MOVI A, 0    ; 10: 10000000 00000000
