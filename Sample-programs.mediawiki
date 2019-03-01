@@ -55,6 +55,44 @@ https://www.youtube.com/watch?v=P9jCTSYUaJ8
 
 https://www.youtube.com/watch?v=RIoIWR7b1Ps
 
+== Calculation of Pi ==
+
+Using 22/7 fraction to calculate digits of Pi.
+
+ int a = 22;
+ int b = 7;
+ do
+ {
+  int d = a / b;
+  a = (a % b) * 10;
+  out(d);
+ }
+ while (1=1);
+
+  MOVI A, 22   ; 00:
+  MOVI B, 7    ; 01:
+ Main:
+ Div:
+  MOVI D, 0    ; 02:
+  MOVI C, 8    ; 03:
+ Loop:
+  ADD A, A, A  ; 04:
+  ADC D, D, D  ; 05:
+  SUB F, D, B  ; 06:
+  JMP C, Next  ; 07:
+  SUB D, D, B  ; 08:
+  ADD A, A, 1  ; 09:
+ Next:
+  SUB C, C, 1  ; 0a:
+  JMP NZ, Loop ; 0b:
+  # Display next digit in S
+  MOV S, A     ; 0c:
+  ADD D, D, D  ; 0d:
+  ADD A, D, D  ; 0e:
+  ADD A, A, A  ; 0f:
+  ADD A, A, D  ; 10:
+  JMP Main     ; 11:
+
 == Multiplication subroutines ==
 
 TODO
@@ -192,7 +230,7 @@ https://www.youtube.com/watch?v=hHF_ab6-ruQ
   return d;
  }
 
- ; D, M - operands, D - result, A - remainder
+ ; D, M - operands, D - result, A - remainder, B - temp
   MOVI D, op1  ; 00: 10000011 iiiiiiii
   MOVI M, op2  ; 01: 10000100 iiiiiiii
   MOVI A, 0    ; 02: 10000000 00000000
@@ -207,9 +245,7 @@ https://www.youtube.com/watch?v=hHF_ab6-ruQ
  Next:
   SUB B, B, 1  ; 0b: 01011001 10011001
   JMP NZ, Loop ; 0c:
-  SHR C, C     ; 0d: 01111010 00101100
-  ADC D, D, D  ; 0e: 01000011 00111011
-  HALT         ; 0f: 00010000 00000000
+  HALT         ; 0d: 00010000 00000000
 
 == Games ==
 
