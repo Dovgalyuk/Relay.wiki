@@ -85,7 +85,7 @@ Using 22/7 fraction to calculate digits of Pi.
  Next:
   SUB C, C, 1  ; 0a:
   JMP NZ, Loop ; 0b:
-  # Display next digit in S
+  ; Display next digit in S
   MOV S, A     ; 0c:
   ADD D, D, D  ; 0d:
   ADD A, D, D  ; 0e:
@@ -95,41 +95,41 @@ Using 22/7 fraction to calculate digits of Pi.
 
 For 355/113 fraction:
 
-  # var a
-  MOVI A, 1
-  MOVI B, 99
-  # var b
-  MOVI M, 113
+  ; var a
+  MOVI A, 1    ; 00: 
+  MOVI B, 99   ; 01: 
+  ; var b
+  MOVI M, 113  ; 02:
  Main:
  Div:
-  MOVI D, 0
-  MOVI C, 16
+  MOVI D, 0    ; 03:
+  MOVI C, 16   ; 04:
  Loop:
-  ADD B, B, B
-  ADC A, A, A
-  ADC D, D, D
-  SUB F, D, M
-  JMP C, Next
-  SUB D, D, M
-  ADD B, B, 1
+  ADD B, B, B  ; 05:
+  ADC A, A, A  ; 06: 
+  ADC D, D, D  ; 07: 
+  SUB F, D, M  ; 08: 
+  JMP C, Next  ; 09: 
+  SUB D, D, M  ; 0a: 
+  ADD B, B, 1  ; 0b: 
  Next:
-  SUB C, C, 1
-  JMP NZ, Loop
-  # Display next digit in S
-  MOV S, B
-  # rem * 2 still less than 256
-  ADD D, D, D
-  MOVI A, 0
-  # rem * 4
-  ADD B, D, D
-  ADC A, A, A
-  # rem * 8
-  ADD B, B, B
-  ADC A, A, A
-  # rem * 10
-  ADD B, B, D
-  ADC A, A, 0
-  JMP Main
+  SUB C, C, 1  ; 0c:
+  JMP NZ, Loop ; 0d:
+  ; Display next digit in S
+  MOV S, B     ; 0e:
+  ; rem * 2 still less than 256
+  ADD D, D, D  ; 0f:
+  MOVI A, 0    ; 10:
+  ; rem * 4
+  ADD B, D, D  ; 11:
+  ADC A, A, A  ; 12:
+  ; rem * 8
+  ADD B, B, B  ; 13:
+  ADC A, A, A  ; 14:
+  ; rem * 10
+  ADD B, B, D  ; 15:
+  ADC A, A, 0  ; 16:
+  JMP Main     ; 17:
 
 == Multiplication subroutines ==
 
