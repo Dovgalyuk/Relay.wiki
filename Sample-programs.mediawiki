@@ -140,28 +140,30 @@ For 355/113 fraction with simpler division algorithm:
   MOVI M, 113  ; 02: 10000100 01110001
  Main:
  Div:
-  MOVI L, 255  ; 03: 10000xxx 11111111
+  MOVI L, 0    ; 03: 10000xxx 00000000
  Loop:
-  ADD L, L, 1  ; 04: 
-  SUB D, B, M  ; 05:
-  SBC C, A, 0  ; 06:
-  MOV NC, B, D ; 07:
-  MOV NC, A, C ; 08:
-  JMP NC, Loop ; 09:
+  SUB D, B, M  ; 04:
+  SBC C, A, 0  ; 05:
+  JMP C, Exit  ; 06:
+  ADD L, L, 1  ; 07: 
+  MOV B, D     ; 08:
+  MOV A, C     ; 09:
+  JMP Loop     ; 0a:
+Exit:
   ; Display next digit in S
-  MOV S, L     ; 0a: 
+  MOV S, L     ; 0b: 
   ; rem * 2 still less than 256
-  ADD D, B, B  ; 0b:
+  ADD D, B, B  ; 0c:
   ; rem * 4
-  ADD B, D, D  ; 0c: 01001001 00111011
-  ADC A, A, A  ; 0d: 01000000 00001000
+  ADD B, D, D  ; 0d: 01001001 00111011
+  ADC A, A, A  ; 0e: 01000000 00001000
   ; rem * 8
-  ADD B, B, B  ; 0e: 01001001 00011001
-  ADC A, A, A  ; 0f: 01000000 00001000
+  ADD B, B, B  ; 0f: 01001001 00011001
+  ADC A, A, A  ; 10: 01000000 00001000
   ; rem * 10
-  ADD B, B, D  ; 10: 01001001 00011011
-  ADC A, A, 0  ; 11: 01000000 10001000
-  JMP Main     ; 12: 10000111 00000011
+  ADD B, B, D  ; 11: 01001001 00011011
+  ADC A, A, 0  ; 12: 01000000 10001000
+  JMP Main     ; 13: 10000111 00000011
 
 == Multiplication subroutines ==
 
