@@ -149,7 +149,7 @@ For 355/113 fraction with simpler division algorithm:
   MOV B, D     ; 08:
   MOV A, C     ; 09:
   JMP Loop     ; 0a:
-Exit:
+ Exit:
   ; Display next digit in S
   MOV S, L     ; 0b: 
   ; rem * 2 still less than 256
