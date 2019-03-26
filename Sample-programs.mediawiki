@@ -142,13 +142,13 @@ For 355/113 fraction with simpler division algorithm:
  Div:
   MOVI L, 0    ; 03: 10000110 00000000
  Loop:
-  SUB D, B, M  ; 04: 01100011 00011100
-  SBC C, A, 0  ; 05: 01011010 10001000
+  SUB D, B, M  ; 04: 01011011 00011100
+  SBC C, A, 0  ; 05: 01010010 10001000
   JMP C, Exit  ; 06: 10110111 00001011
   ADD L, L, 1  ; 07: 01001110 11101001
   MOV B, D     ; 08: 00011001 00110000
   MOV A, C     ; 09: 00011000 00100000
-  JMP Loop     ; 0a: 11110111 00000100
+  JMP Loop     ; 0a: 10000111 00000100
  Exit:
   ; Display next digit in S
   MOV S, L     ; 0b: 00011101 01100000
