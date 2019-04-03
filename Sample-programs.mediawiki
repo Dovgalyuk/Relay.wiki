@@ -165,6 +165,8 @@ For 355/113 fraction with simpler division algorithm:
   ADC A, A, 0  ; 12: 01000000 10001000
   JMP Main     ; 13: 10000111 00000011
 
+https://youtu.be/bOOCfx2EN10
+
 == Multiplication subroutines ==
 
 TODO
