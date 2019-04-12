@@ -20,9 +20,9 @@ These actions are performed by the following signals:
 [[https://github.com/Dovgaluk/Relay/blob/master/Schemes/ALU%20timing.png]]
 
 ALU requires 5 clock ticks to calculate, latch, and feed the result to the bus:
-# Tick 1 - LD_RES resets result register, and SEL_ALU enables specific ALU block and latches the result into the result register.
-# Tick 2 - SEL_ALU remains high to latch calculation result into the result register.
-# Tick 3 - pause to let LD_RES and SEL_ALU down. ALU stops calculating then and result register becomes stable.
+# Tick 1 - LD_RES resets result register, and SEL_ALU1/2 enables ALU inputs.
+# Tick 2 - raising SEL_ALU and lowering LD_RES selects the specific ALU block and latches calculation result into the result register.
+# Tick 3 - pause to let SEL_ALU down. ALU stops calculating then and result register becomes stable.
 # Tick 4 - LD_DST is set to high. It resets destination register and CY "register" which is situated in the ALU.
 # Tick 5 - SEL_RES puts the value of the result register onto the data bus 1. CY storage receives new value too.
 
