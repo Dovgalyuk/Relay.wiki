@@ -17,7 +17,7 @@ Calculations performed with ALU contain the following steps:
 
 These actions are performed by the following signals:
 
-[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/ALU%20timing.jpg]]
+[[https://github.com/Dovgaluk/Relay/blob/master/Schemes/ALU%20timing.png]]
 
 ALU requires 5 clock ticks to calculate, latch, and feed the result to the bus:
 # Tick 1 - LD_RES resets result register, and SEL_ALU enables specific ALU block and latches the result into the result register.
